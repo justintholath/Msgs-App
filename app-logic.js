@@ -16,6 +16,7 @@ async function main_menu() {
 
     html += '</div>';
     htmlOutput.innerHTML = html;
+    alert(html);
 }
 
 function GoToChapter(inVal) {
