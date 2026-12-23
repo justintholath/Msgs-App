@@ -1,0 +1,489 @@
+h0:Biothics and Christian Life
+
+h1:1. CHRISTIANITY AND HEALTH CARE IN A FALLEN WORLD
+h4:Page 23
+This book focuses primarily on personal bioethical decisions that
+Christians must make for themselves or for loved ones. As such it
+does not focus on bioethics in the public square, that is, upon the
+economic, legal, and political dimensions of bioethics. The fact that
+the book has this particular focus, however, does not imply that the
+public dimensions of bioethics are unimportant or that Christians
+should be uninvolved with them. If I am to set forth a Christian view
+of bioethics, then I must provide at least a general perspective on the
+relationship between the believer’s Christian commitment and his life
+in the broader—and largely unbelieving—world of health care. This
+is because thoughtful Christians who seek to be faithful in their
+private bioethical decisions will necessarily confront important issues
+that involve the public dimension of bioethics. Should Christians
+participate in the mainstream health-care system or should they
+establish their own Christian hospitals, medical schools, and
+insurance companies? Are Christians’ biblically shaped convictions
+on matters such as abortion or euthanasia unique to Christianity, or
+are they also binding upon non-Christians? Are believers able to
+have morally meaningful discussions with unbelievers and, if so, how
+should these discussions take place?
+
+pb:------------------------------------------------------------------
+h4:Page 24
+
+In this chapter I argue that, though readers should strive to attain a
+perspective on bioethics and to make private health-care decisions
+in ways that are consistent with their distinctive Christian life (the
+focus of this book), they should do so while continuing to participate
+in the mainstream health-care system and making appropriate
+contributions to public policy debates about bioethics.
+
+h2:Christian Bioethics and Secular Bioethics: Contemporary Approaches
+
+To describe important contemporary perspectives on the relationship
+of Christianity to the public dimensions of bioethics, I use the terms
+Christian bioethics and secular bioethics. By “secular” bioethics I do
+not mean “evil” or “godless” bioethics, but simply the discussions and
+debates about bioethics that take place in the broader world where
+there is no universally shared religious faith. Where do Christians
+stand in relation to the broader world of health care, and how should
+they participate in the bioethical debates that take place within this
+world? Bioethicists from a variety of theological and philosophical
+persuasions have attempted to answer such questions, with a
+remarkable divergence of opinion.
+
+~g~Five general approaches to the relationship of Christian bioethics and secular bioethics can be found among contemporary writers: (1) secular bioethics only, (2) Christian bioethics only, (3) secular and Christian bioethics identical, (4) secular and Christian bioethics radically different, and (5) secular and Christian bioethics distinct but legitimate.~g~
+
+h3:Secular Bioethics Only
+Writers who represent the first category, secular bioethics only, make morally serious arguments about bioethical issues for society as a whole and do so ~m~through philosophical or pragmatic argumentation ~m~.
+Though some of these bioethicists are religious people, their writings
+are non-theological, and they ~m~seek to address all people in a way that appeals to their moral sensibilities ~m~ no matter what their religious
+convictions. The ~m~influential framework for bioethics espoused by Tom Beauchamp and James Childress, often called ~i~principlism~i~~m~, falls into this category. ~m~Beau-champ and Childress argue for the existence of a “common morality” that is shared by all morally serious people in all cultures~m~. This common morality is not ~m~a theory of ethics but a set of principles and norms of ~m~
+
+pb:------------------------------------------------------------------
+h4:Page 25
+
+~m~conduct~m~. Beauchamp and Childress
+acknowledge that there are also moralities specific to particular
+communities and that some people in all cultures refuse to live by
+aspects of the common morality, but they believe that the common
+morality provides a means for cross-cultural critique of immoral
+practices in particular communities. ~m~Beauchamp and Childress derive four fundamental principles from the common morality that ought to guide the professional ethics of health-care providers: respect for autonomy, nonmalificence, beneficence, and justice.~m~
+Through application of these principles in concrete circumstances,
+Beauchamp and Childress aim to provide an ethical standard for
+medical practice in a health-care system that encompasses people
+from a range of communities and creeds.
+
+Another example of a secular bioethics only approach is that of
+Robert Veatch. Veatch argues against a medical ethics derived
+solely from within the medical profession and advocates instead a
+medical ethics that emerges out of a social contract or covenant
+among all the members of society—medical professionals and
+nonprofessionals, those with social power and those without it.
+Though Veatch determines the content of bioethics in a way different
+from Beauchamp and Childress, the two approaches agree in
+seeking to develop a universally applicable bioethics governing a
+medical system comprised of people from all communities and faiths.
+
+h3:Christian Bioethics Only
+A starkly different alternative to the secular bioethics only
+perspective is the Christian bioethics only approach. Adherents to
+this approach set forth ~m~a bioethics derived solely from their theological convictions and wish their distinctively Christian approach to bioethics to control all health-care practice~m~. ~m~John Frame’s ~i~Medical Ethics~i~~m~ provides an example. Appealing to the doctrine of sola Scriptura, Frame ~m~sets out to answer various bioethical questions through application of biblical teaching~m~. 
+He notes the deficiencies of secular bioethics, but never discusses whether secular bioethics is a legitimate enterprise in any respect, ~m~nor does he acknowledge the legitimacy or usefulness of any nonbiblical source of moral knowledge (such as a concept of natural law known through God’s general revelation). ~m~
+For Frame, society-wide bioethical questions are simply to be solved by applying biblical principles. Should the child of a Jehovah’s Witness be given a blood transfusion against the wishes of her parents? Frame states 
+
+pb:------------------------------------------------------------------
+h4:Page 26
+
+that the Bible considers people
+“competent” who obey God’s will, and therefore since Jehovah’s
+Witnesses have a false view of God, they are not competent to make
+such decisions for their children. Civil courts should order the
+transfusion against their objections. What if a physician becomes
+concerned about the question of confidentiality? Frame says that he
+should require his patients to agree to “biblical principles of
+confidentiality.”
+
+Other examples of a Christian bioethics only approach may be
+found in various visions of the Christian transformation of modern
+health care. Marsha Fowler’s contribution to a volume of essays on
+Christian engagement in society’s bioethical debates is illustrative.
+Appealing to the convictions of her own denomination (Presbyterian
+Church [USA]) and to her interpretation of the broader Reformed
+tradition, Fowler argues that the church is to be actively involved in
+transforming the health-care practices of the world. The church
+should have a prophetic voice in society and engage in political
+action and critique. Through an “incarnational ministry” that
+“embraces the whole of life,” the church must seek to usher in the
+biblical vision of shalom. As an example she points to her own
+congregation’s “health ministry,” which offers aerobics classes,
+walking groups, and free blood pressure screening for church
+members and the community.
+
+h3:Secular and Christian Bioethics Identical
+A third general approach is what I call the secular and Christian
+bioethics identical perspective. ~m~This approach differs from the secular bioethics only approach because it seeks to bring religious and theological considerations to bear upon bioethical discussions. ~m~
+It also differs from the Christian bioethics only approach in that it refuses to see theological reasoning as the only way to resolve bioethical questions and does not attempt to impose a distinctively Christian vision upon the broader society. This secular and Christian
+bioethics identical approach is probably best exemplified by a
+number of prominent Roman Catholic bioethicists. These writers
+~m~refer to a concept of natural law in order to identify sets of goods, values, and experiences that are common to all people, promote general human flourishing, and provide a foundation for a universal and cross-cultural morality. Bioethics, then, ought to develop in conformity with this universal morality.~m~
+
+pb:------------------------------------------------------------------
+h4:Page 27
+
+For such writers, Christianity and theological truth contribute little
+or nothing substantive to bioethics, but serve to reinforce and enrich
+natural law bioethics in various ways. For the late Richard
+McCormick, “the Christian tradition only illumines human values,
+supports them, provides a context for their reading at given points in
+history. It aids us in staying human by underlining the truly human
+against all cultural attempts to distort the human.” For Lisa Sowle
+Cahill, theology can contribute to bioethics by raising awareness of
+the importance of justice and social solidarity and “explicitly religious
+narratives and symbols can also have a public role in widening the
+moral imaginations of people from diverse traditions and faiths.”
+James Walter and Thomas Shannon argue that religion, and
+specifically their Roman Catholic tradition, illumines or “adds value
+to” certain aspects of issues that are often overlooked, such as
+inclusive concern for all people through ideas of the common good,
+justice, and human dignity. For all of these Roman Catholic ethicists,
+theology serves primarily to clarify, reinforce, and inspire adherence
+to truth about bioethics that is generally known and applicable to all
+people apart from Christian conviction.
+
+h3:Secular and Christian Bioethics Radically Different
+Almost diametrically opposite this last perspective is the secular and
+Christian bioethics radically different approach. The most well-known
+advocate of such an approach is H. Tristram Engelhardt, a physician
+and philosopher who converted in mid-career to Eastern Orthodox
+Christianity. Engelhardt takes a very pessimistic view of the
+possibility of genuine moral discourse in a pluralistic secular society.
+~m~In the post-Enlightenment world, Engelhardt argues, there are no commonly held metaphysical or theological convictions that could serve as a basis for substantive moral conversation and agreement. Some common, secular bioethics is possible, but it is procedural only~m~, not substantive. In other words, secular bioethics is simply ~m~a set of procedures and rules that people agree to live by~m~. This is what
+Engelhardt calls the “principle of permission” that binds people who
+are moral strangers to one another.
+
+Yet Engelhardt also describes a Christian bioethics that is as
+substantively rich as secular bioethics is substantively poor.
+Engelhardt believes that traditional Christianity (particularly in its
+Eastern Orthodox expression), through its theological teaching about
+life, grace, 
+
+pb:------------------------------------------------------------------
+h4:Page 28
+
+and union with God, provides the basis for a profound
+bioethics that binds communities who adhere to these teachings.
+Hence Christian bioethics must be radically distinct from the secular
+bioethics that rests only upon the bare will of individuals consenting
+to live with one another in a certain way. Not surprisingly, Engelhardt
+encourages Christians to develop their own medical-care system in
+order to put into practice their distinctive moral convictions.
+
+h3: Secular Bioethics and Christian Bioethics Distinct but Legitimate
+
+I label the final approach to these issues secular bioethics and
+Christian bioethics distinct but legitimate. Unlike the first two
+approaches, ~m~this approach seeks to account for both a Christian, theological inquiry into bioethics and a common, secular inquiry in which people from various religious convictions can participate~m~. Unlike the secular and Christian bioethics identical approach, ~m~this approach does not simply equate secular and Christian bioethics, but recognizes that Christian bioethics rests on theological truths unknown to the broader world and hence cannot be substantively identical to secular bioethics~m~. Finally, this approach differs from the secular and Christian bioethics radically different approach in ~m~believing that secular bioethics is not simply procedural but can involve genuine and meaningful moral discussion~m~.
+
+We find examples of the distinct but legitimate approach in both
+Roman Catholic and Protestant sources. Among Roman Catholics,
+for instance, Edmund Pellegrino and David Thomasma have written
+two books whose very titles hint at their approach: The Virtues in
+Medical Practice (1993) and The Christian Virtues in Medical
+Practice (1996). In the first volume, ~m~they use a philosophical conception of virtue in order to set forth an “internal morality of medicine” (i.e., a medical ethics derived from the goals that the practice of medicine seeks to attain~m~, not a medical ethics derived from the principles of a general theory of ethics). In the second volume Pellegrino and Thomasma argue that these ~m~philosophical virtues, when combined with (Roman Catholic) Christian commitment, are transformed to a level of grace~m~. Christian commitment brings “charity” into the picture. ~m~Charity gives new insight into the virtues and “perfects” philosophical morality through transcending the possibilities of nature~m~. A Christian ethic of 
+
+pb:------------------------------------------------------------------
+h4:Page 29
+
+medicine, therefore, imposes obligations that are purely optional or
+supererogatory from a naturalistic perspective.
+
+Among evangelical Protestants, John Jefferson Davis, Scott Rae,
+and Paul Cox offer examples of this distinct but legitimate approach
+but in a different vein from the Roman Catholic perspective of
+Pellegrino and Thomasma. These three evangelical writers believe
+that Christians must operate within the broader health-care system
+and participate in its bioethics debates, and they encourage
+Christians to utilize arguments from general revelation (or natural
+law) rather than exclusively from Scripture in order to be as
+persuasive as possible when dealing with unbelievers. Nevertheless,
+they also recognize that Christians’ knowledge and experience of
+redemption in Christ, as revealed in Scripture, provides crucial
+perspective on bioethics that shapes a Christian approach to
+bioethics in significant ways. From a different angle, but also
+representing a distinct but legitimate approach, is the recent work of
+Joel Shuman and Brian Volck. These authors argue that modern
+medicine is among the “powers” ordained by God, but that it is also
+prone to abuse its power in god-like fashion. Therefore Shuman and
+Volck believe that Christians should continue to access the
+mainstream health-care system—with appropriate caution and
+detachment from its false promises. But Christians should also learn
+to care for one another holistically in the church through giving
+counsel to one another in their medical decisions, helping the poor to
+gain access to health care, and practicing hospitality.
+
+h2:Christianity, Secular Bioethics, and Mainstream Medicine: A Proposal
+These few simple categories illustrate the variety of approaches to
+the question of Christian involvement in the health-care system and
+of Christian theological contribution to the bioethics enterprise. I
+believe that the most theologically sound and balanced approach is
+a version of the last: secular bioethics and Christian bioethics are
+distinct but legitimate. ~m~Christians should participate in the mainstream healthcare system and contribute to its bioethical debates, while recognizing that their Christian faith has radically transformed their perspective on many important issues of life and death.~m~
+
+According to this approach, ~m~God has ordained a common cultural task for all human beings to pursue together, and the practice of~m~
+
+pb:------------------------------------------------------------------
+h4:Page 30
+
+~m~medicine and the protection of life fall within this task.~m~ Christians may
+therefore participate freely in the secular health-care system with
+people of many different religious beliefs. ~m~The common cultural task, as God-ordained, is not morally neutral (even though it is not uniquely Christian), and thus Christians can pursue meaningful moral conversations with non-Christians in regard to bioethics in modern medicine.~m~ ~m~Within the context of this general, secular bioethics that concerns all people in their common life, Christians must also shape their individual and communal views of bioethics in accord with their distinctive theological convictions.~m~ The range of
+Christian truth about matters such as the image of God, suffering,
+death, and resurrection cannot help but mold their perspective on
+bioethics. Scripture’s teaching should aid Christians in understanding
+the kind of bioethics that should govern all people in the public
+realm. But ~m~the knowledge and experience of God’s grace in Christ should also instill a range of virtues and a perspective on life and death that will transform Christians’ attitude toward bioethical issues and transform the way that they make decisions about a host of matters for which there are no universally binding moral rules.~m~
+
+h3:The Christian’s Identity in the World
+
+~m~God created human beings in his own image and likeness (Gen. 1:26–27). This rich theological truth, to be explored in more detail in the next chapter, is foundational for bioethics in establishing human beings as creatures of great dignity and honor, called to life and threatened with death only as a curse and punishment for disobedience to God.~m~ After the fall into sin, God placed this curse
+upon the human race and consigned human beings to return to the
+dust from which they were taken (Gen. 3:19). ~m~Alongside this curse came the first proclamation of the gospel, promising that a seed of the woman would crush the head of the serpent’s seed (Gen. 3:15).~m~
+~m~The human race would be a divided race, therefore, comprised of those who cling by faith to this coming Savior and those who persist in rebellion against God.~m~ The early chapters of Genesis describe
+Cain and his progeny and the builders of the tower of Babel as
+examples of the latter group, but also point to Noah and Abraham as
+members of the remnant who worshiped the one true God and clung
+to his promises. God made a covenant with Abraham that set him
+and his family apart from the world yet promised that through him
+blessing would come to all the 
+
+pb:------------------------------------------------------------------
+h4:Page 31
+
+peoples of the earth. ~m~Augustine, in his famous ~i~The City of God~i~, identified these two groups of human beings as constituting two cities that live in conflict and enmity with one another.~m~
+
+~m~Augustine also noted that the people of these two cities mix in this world. Though the two cities have different destinies in the age to come, they live side by side here and now.~m~ Though God placed a
+curse on the human race, he did not let it sink into complete chaos.
+Many sorts of people—both believers and unbelievers—live law-
+abiding lives in society and make productive contributions to culture.
+This is evident in several ways already in Genesis 4. God put a
+“mark,” or oath, upon Cain (Gen. 4:15) in order to indicate that a
+system of justice will exist on earth (however imperfectly). Cain went
+on to build a city (Gen. 4:17), and three of his descendents, Jabal,
+Jubal, and Tubal-Cain, became the fathers of three great areas of
+culture: agriculture, music, and metallurgy (Gen. 4:20–22). ~m~After the flood, God entered into a covenant with Noah and through him with “every living creature”~m~ (Gen. 9:10, 12, 15–16). ~m~This covenant made no promise of forgiveness of sins or eternal life, but did assure all creation that God would uphold the order of nature, that family life would continue, and that a human justice system would be operative (Gen. 8:22; 9:1, 5–7)~m~. Genesis 4:15 and 9:6 are particularly relevant.
+In both of these texts God ordained a system of human justice not as
+the sole possession of those who believed in him but as the common
+possession of the human race. In both texts the particular crime that
+prompts the need for justice is murder, the ultimate dishonoring of
+human life. Genesis 9:6 even reminds readers that God created man
+in his image:
+
+ip:~m~Whoever sheds man’s blood,
+ip:~m~By man shall his blood be shed,
+ip:~m~For in the image of God
+ip:~m~He made man.
+
+Protection of life in the human justice system takes place because of
+the enduring dignity and honor of human beings as the pinnacle of
+God’s creation.
+
+~m~These opening chapters of Genesis, therefore, indicate that though God has called out a people for himself from the world and promised them salvation from their sins, he has also ordained that all people, whatever their religious convictions, must live together as divine image ~m~
+
+pb:------------------------------------------------------------------
+h4:Page 32
+
+~m~bearers entrusted with the continuing tasks of human culture: having children, building cities, planting farms, making music, forging metal, and especially securing justice against wrongdoers~m~. Of course the ~m~religiously mixed societies of this world will often fail miserably~m~ at these tasks. Biblical accounts of the flood, Babel, and ~m~Sodom and Gomorrah testify about particularly egregious failures~m~, and history is littered with stories of cultural perversions small and great. Yet cultural achievements and just judgments also
+fill the pages of history, and God’s people have rightly participated in
+and benefited from this work. Though set apart unto salvation by a
+divine covenant, Abraham did not isolate himself from the world, but
+made covenants with its civil leaders (Gen. 21:27–34), participated in
+its commerce (Gen. 23:10–20), fought in its wars (Gen. 14:1–16),
+and engaged in meaningful moral discussions about questions of
+justice (Gen. 20:8–13). For a time, and for particular purposes in his
+larger plan of redemption (see Gal. 3:19–24), God set aside Old
+Testament Israel from the world in the promised land of Canaan. In
+the land, Israel was to continue pursuing basic human cultural
+pursuits such as childrearing, agriculture, music, and justice, though
+it did so not with the world but separated from the world. Even Old
+Testament Israel, however, exercised cultural camaraderie with
+foreigners and unbelievers outside of the land (e.g., 1 Kings 5:1–12),
+and this was particularly evident when they were exiled in Babylon
+(Jer. 29:4–9).
+
+The New Testament instructs God’s people to conduct themselves
+similarly to Abraham and the exiles in Babylon. The New Testament
+church is not like Old Testament Israel, an ethnically defined people
+living in one small geographical area, but is a multiethnic people
+residing throughout the world. ~m~Like Abraham, members of the New Testament church are pilgrims and sojourners in lands where they live side by side with those who do not know the one true God~m~ (Heb. 11:8–10, 13–16; 1 Pet. 1:1; 2:11). ~m~Significantly, Revelation 17–18 describes the church as living in Babylon, like the Jewish exiles of old. This Babylon, representing the cities of this world, is a place of commerce and cultural achievement. Its promises of wealth, honor, and security are deceptive and fleeting, and God warns believers to be on guard against its allures.~m~ Believers must be separate from the
+world in purity (2 Cor. 6:14–18), must be zealous for the holiness of
+the church (1 Corinthians 5), must strive to take every thought
+captive to Christ (2 Cor. 10:4–5), and must be transformed in the
+
+pb:------------------------------------------------------------------
+h4:Page 33
+
+renewing of their minds (Rom. 12:2). ~m~In short, the ancient conflict of Genesis 3 between the seed of the serpent and the seed of the woman is alive and well, and Christians must be on guard against the assaults of Satan (1 Pet. 5:8).~m~ Yet this is not the entire story of
+the New Testament. ~m~Paul reminds his readers that though the church is to be a holy community, it is not called to leave the world, but must continue to associate with the wicked in their daily lives (1 Cor. 5:9– 10). It will purchase and use the things of this world, though never becoming engrossed by them (1 Cor. 7:29–31)~m~. The civil authority
+that God implicitly gave to kings and governors in Genesis 4:15 and
+9:6 still holds sway, and believers must submit to their work of
+bearing the sword for the enforcement of justice (Rom. 13:1–7).
+Though they are not of Babylon, they must continue for a time to live
+in Babylon and participate with unbelievers in a range of cultural
+pursuits.
+
+This biblical overview of the relation of Christians to the broader
+culture is of the greatest relevance to questions about Christianity
+and bioethics. For one thing, ~m~Christians must be aware of the ongoing conflict between themselves and the seed of the serpent described in Genesis 3:15. Satan was a “murderer from the beginning” (John 8:44), and thus Christians should not be surprised to find the forces of a “culture of death” present in society.~m~ Believers must be vigilant and bear testimony in their evangelism and
+apologetics to the truth that is in Christ and to the value of life over
+against the spirit of the world.
+
+h3:Bioethics as a Common Task
+
+In addition to this important task of bearing testimony for Christ over
+against the evil forces of this world, however, Christians have
+another crucial responsibility: pursuing medical progress and
+thinking morally about health care alongside and in common with this
+world. ~m~If bioethics at the most general level concerns moral issues related to the protection and promotion of life, then Christians cannot treat bioethics as if it is their concern alone and as if they have a monopoly on thinking through bioethical problems.~m~ As noted above
+in relation to biblical texts such as Genesis 4:15, Genesis 9:6, and
+Romans 13:7, the protection of life is a task that God entrusts to the
+whole human race through its civil officials. By his own appointment,
+God calls Christians to protect human life and to promote its
+flourishing in concert with people who do not share their faith. If
+raising children, 
+
+pb:------------------------------------------------------------------
+h4:Page 34
+
+farming, making music, forging metal, and pursuing
+justice are common tasks, then the art of medicine must be too. As
+Christians and non-Christians alike study ways to make their crops
+grow better and to make their music more beautiful—and share the
+fruits of their learning with each other—so Christian and non-
+Christian researchers, physicians, and patients together should seek
+to care for the body and to heal its ills. When evil forces intervene
+and lovers of death undermine the value of human life, Christians
+alongside unbelievers are called to seek just resolutions.
+
+For such reasons Christians have no compelling reason to
+abandon the mainstream health-care system or to seek medical care
+from Christians only. Community hospitals, medical schools,
+insurance companies, and medical practice groups are legitimate
+expressions of the common cultural task that God bestowed upon
+the human race as a whole. Immoral things happen within such
+institutions, of course. ~m~Within all cultural institutions people (sometimes professing Christians themselves) perpetrate terrible things, but this does not strip these institutions of their God-ordained legitimacy. The Roman government toward which Paul commanded obedience in Romans 13:1–7 was far more brutal than any contemporary Western government.~m~ The so-called culture of death is
+indeed at work in today’s health-care establishment, but a culture of
+life is vibrantly present there as well. Today more than any other time
+in history the practice of medicine is able to alleviate pain, heal
+diseases, and hold death at bay. Many readers of this book would
+not have survived infancy had they been born two hundred years
+ago, and most of the others would have lived with severe discomfort
+that a simple trip to Walgreen’s or the dentist can now easily cure.
+~m~For Christians to cut themselves off from the amazing progress of modern medicine is to do disservice to the cause of life and its flourishing.~m~
+
+Likewise, Christians have good reason to participate in bioethics
+discussions and debates in the public square, and to do so in ways
+that respect the God-ordained character of its cultural life. Most
+bioethical issues are social and political issues in some respects.
+~m~Society as a whole, and civil government in particular, is entrusted with the protection of life and the enforcement of justice against those who threaten it. Thus issues such as abortion, stem-cell research, fertility methods, and assisted suicide, insofar as they concern important and controversial questions of life and death, demand some sort of political resolution.~m~ 
+
+pb:------------------------------------------------------------------
+h4:Page 35
+
+Political decision—by action or nonaction—must determine whether such practices are to
+be permitted or forbidden. Bioethical questions also arise in
+nonpolitical social settings such as hospitals and medical schools
+and in the development of professional responsibility codes for
+health-care workers. Christians and non-Christians alike have a
+stake in these debates, and Christians have no privileged place in
+the public square, the realm where God wills Christians and non-
+Christians to live in common. Thus Christians have an obligation to
+engage in these bioethics discussions in ways that respect the fact
+that the public square is meant for Christians and non-Christians
+together. To this extent Christians have an interest in “secular”
+bioethics.
+
+This Christian interest in secular bioethics does not mean that
+believers are ever to give up their Christian presuppositions or to set
+aside Scripture as their highest authority. Christians’ commitment to
+Scripture must define their views of human nature, suffering, death,
+and resurrection in ways that will always be determinative for their
+moral thinking. Yet since God has established civil society in its
+many dimensions as a common realm, believers cannot demand
+adherence to the Christian Scriptures as a condition for participating
+in debates in the public square. Christians may be grateful that God
+has revealed himself and his law in nature as well as in Scripture.
+This is often referred to as natural revelation. Scripture teaches that
+creation in general and the human conscience in particular make
+known to all human beings crucial things about God and his moral
+will for them (Ps. 19:1; Rom. 1:18–32; 2:14–15). By their nature as
+image bearers of God, all people know something of the value of
+human life and the need that it be protected (Gen. 9:6; Rom. 1:29).
+These same biblical texts remind us that unbelievers are prone to
+corrupt and to disobey the things that they know by nature. Yet they
+do know the moral law of God (Rom. 1:19–21, 32) and often do it
+(Rom. 2:14), albeit in an external and partial way.
+
+For such reasons Christians can have genuine moral
+conversations with non-Christians. Secular bioethics can be
+bioethics. Christians do not share basic presuppositions about God
+and this world with non-Christians (as a subjective matter), but God’s
+natural revelation about himself and his world is common to them
+both (as an objective matter). ~m~While Christians must always look to Scripture to shape and correct their own understanding of natural revelation, creative appeal to the truths that unbelievers know by natural revelation ~m~
+
+pb:------------------------------------------------------------------
+h4:Page 36
+
+~m~provides a way for Christians to engage in meaningful moral conversations in the public square with those who do not acknowledge the authority of Scripture.~m~ While the ethics of Scripture specifically addresses people as Christians, those who
+have died and been raised with Christ, the moral law revealed in
+nature addresses all people as human beings. That is, Scripture
+commands obedience as a response to the redemption experienced
+in Christ while the moral law of nature places obligations upon all
+people based on their common created humanity. Natural revelation
+therefore provides an appropriate means for Christians to converse
+with non-Christians in the bioethics of the broader world.
+
+Christians surely must be modest in their expectations about what
+can be accomplished in their participation in secular bioethics. They
+can be confident in God’s promises to preserve this created world
+and its civil society until the end of history (Gen. 8:22) and thus that
+their participation in its life will not be in vain. But they should also be
+sober-minded in light of biblical assurance that the world will remain
+desperately sinful, full of suffering and persecution for Christians,
+until the end of history (e.g., 2 Thess. 1:5–10; 2 Tim. 3:1–5).
+Christian participation in secular bioethics, primarily through creative
+appeals to natural revelation, should never be tainted with utopian
+dreams. ~m~Secular bioethics will not usher in the righteousness of Christ’s heavenly kingdom.~m~
+
+Christian participation in conversations in the public square should
+not be confused with the church’s proclamation of the gospel and
+hope of everlasting life in a new heavens and a new earth. At best,
+Christian participation in the world’s wrestling with bioethics
+questions is a means for God’s gracious preservation of a measure
+of justice and well-being in this “present evil age” (Gal. 1:4). ~m~At certain times and places evil flourishes to a degree that leaves Christians with little opportunity to participate in the public square while maintaining their integrity and thus forces them to withdraw from public life and to pray for better days.~m~ It is hard to imagine, for
+example, how faithful Christians could meaningfully contribute to the
+public “bioethics” of Nazi Germany with its eugenics programs and
+its horrendous scientific experimentation on people deemed
+expendable. But ordinarily Christians are called to participation, to
+whatever extent is possible, albeit with modest expectations.
+
+pb:------------------------------------------------------------------
+h4:Page 37
+
+h2:Conclusion
+Christians should participate in the health-care system of the broader
+world and should contribute to public discussions of bioethics
+controversies in ways appropriate to the fact that the public square is
+divinely ordained as common space among believers and
+unbelievers. Much more could be said about strategies and
+arguments that Christians might employ as they interact with
+unbelievers about public bioethical issues. However, this book
+focuses on developing a distinctively Christian perspective on
+bioethics to equip believers for making personal decisions for
+themselves and their loved ones about health-care issues. Civil law
+and the medical system ought to recognize moral boundaries that
+seek to promote health and to protect life, and Christians must live
+within these boundaries. But within these boundaries, Christians also
+have the freedom to make many personal decisions about how they
+structure their lives in response to issues of health, illness, and
+death. As we make these decisions, we should recognize that the
+truths of the Christian faith have transformed our understanding of
+the meaning of earthly life, the significance of marrying and
+procreating, the purpose of suffering, and the process of dying. The
+next chapter begins to explain why that is the case.
+
