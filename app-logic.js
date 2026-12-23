@@ -1,5 +1,13 @@
 const BASE_URL = 'https://justintholath.github.io/Msgs-App/';
 const htmlOutput = document.getElementById('html-output');
+function escapeHtmlAttr(str) {
+    return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;');
+}
 
 async function main_menu() {
     const baseListUrl = new URL('Sub/list.txt', BASE_URL);
@@ -8,29 +16,40 @@ async function main_menu() {
     const text = await res.text();
 
     const lines = text.split(/\r?\n/).map(s => s.trim()).filter(Boolean);
-    let html = '<div class="container">';
-    html += 'Table of Contents <br>';
+    let html = '<div class="container"><b>Table of Contents</b> <br><br>';
 
     for (const line of lines) {
-        const chapterUrl = new URL(`Sub/${encodeURIComponent(line)}/`, BASE_URL).href;
-        html += `<span onclick="GoToChapter('${chapterUrl}')" style="cursor:pointer;color:blue;text-decoration:none;font-size:16px;">${line}</span><br>`;
+        const [rawFolder, rawCount = '0'] = line.split('||').map(s => s.trim());
+        const fileCount = parseInt(rawCount, 10) || 0;
+        const chapterUrl = new URL(`Sub/${encodeURIComponent(rawFolder)}/`, BASE_URL).href;
+
+        html += `<span onclick="GoToChapter('${escapeHtmlAttr(chapterUrl)}', ${fileCount})" `
+            + `style="cursor:pointer;color:blue;text-decoration:none;font-size:16px;">`
+            + `${escapeHtmlAttr(rawFolder)}</span><br>`;
     }
 
     html += '</div>';
     htmlOutput.innerHTML = html;
 }
 
-async function GoToChapter(chapterUrl) {
-    const subListUrl = new URL('list.txt', chapterUrl);
-    const res = await fetch(subListUrl, { cache: 'no-store' });
-    if (!res.ok) throw new Error(`HTTP ${res.status} for ${subListUrl}`);
-    const text = await res.text();
+async function GoToChapter(chapterUrl, fileCount = 0) {
 
-    const files = text.split(/\r?\n/).map(s => s.trim()).filter(Boolean);
+    const count = Number(fileCount) || 0;
+
+    if (count === 0) {
+        htmlOutput.innerHTML = '<div class="container">No files listed for this section.</div>';
+        return;
+    }
     
+    const files = [];
+    for (let i = 1; i <= count; i++) {
+        const num = String(i).padStart(3, '0');
+        files.push(`file_${num}.txt`);
+    }
+
     const parts = await Promise.all(
         files.map(async (file) => {
-            const fileUrl = new URL(encodeURIComponent(file), chapterUrl);
+            const fileUrl = new URL(file, chapterUrl);
             const fileRes = await fetch(fileUrl);
             if (!fileRes.ok) throw new Error(`HTTP ${fileRes.status} for ${fileUrl}`);
             return fileRes.text();
