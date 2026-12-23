@@ -44,7 +44,7 @@ async function GoToChapter(chapterUrl, fileCount = 0) {
     const files = [];
     for (let i = 1; i <= count; i++) {
         const num = String(i).padStart(3, '0');
-        files.push(`file_${num}.txt`);
+        files.push(`File_${num}.txt`);
     }
 
     const parts = await Promise.all(
