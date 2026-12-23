@@ -1,4 +1,4 @@
-Dogmatic_Theology
-Patristic_Exegesis_2
-Biblical_Hebrew
-Bioethics
+Dogmatic_Theology      ||0
+Patristic_Exegesis_2   ||0
+Biblical_Hebrew        ||0
+Bioethics              ||9
