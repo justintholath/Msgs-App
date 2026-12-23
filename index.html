@@ -2,78 +2,23 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Hofshi:wght@400;700&display=swap">
 <link rel="stylesheet" href="styles.css">
-</head><body>
 
-<!-- ===================================================================================================================================================== -->
-<textarea id="markdown-input">
+</head><body> 
 
-Isaac's Sacrifice, Passover and Yom Kippur                                   ||isaac_sacrifice_passover.html
-Pentecost                                                                    ||Pentecost.html
-Nicene Creed                                                                 ||Nicene_Creed.html
-
-</textarea>
-<!-- ====================================================================================================== -->
-
-<div id="html-toc">
+<div id="html-output">
 </div>
 
 <script>
-
-function formatStr(inString) {
-    const cols = (inString).split('||');
-    var outString = '<span onclick="window.location.href=' + "'Sub/" + cols[1].trim() + "';\"" + ' style="cursor: pointer; color: blue; text-decoration: none;">';
-    outString += cols[0].trim();
-    outString += "</span><br>";
-    return outString;
-};
-
-/**
-    * Converts basic Markdown (headers, lists, and paragraphs) to HTML using pure JavaScript.
-    * This function manually handles nested lists based on simple indentation (4 spaces).
-    */
-function markdown_2_toc(markdown) {
-    const lines = (markdown + "\n").split('\n');
-    let html = '<h1>' + document.title + '</h1>';
-    html += '<div class="container"><h2>Table of Contents</h2>'
-
-    for (let line_i = 0; line_i < (lines.length - 1); line_i++) {
-        const line = lines[line_i].trim(); // The current line
-        if (line == '') {
-            html += '<div style="height: 5px;"></div>';
-        }
-        else {
-            html += formatStr(line)
-        };
-    };
-
-    html += '</div>';
-    return html;
-};
-
-const markdownInput = document.getElementById('markdown-input');
-const html_toc = document.getElementById('html-toc');
-
-/**
-    * Main function to trigger conversion on input.
-    */
-function convertMarkdown() {
-    const markdownText = markdownInput.value;
-    try {
-        var html_ret = markdown_2_toc(markdownText);
-        html_toc.innerHTML = html_ret;
-    } catch (error) {
-        html_toc.innerHTML = `<p>Error in Native Conversion:</p><pre>${error.message}</pre>`;
-        console.error("Native Markdown conversion failed:", error);
-    };
-}
-
-// Run the conversion once on load to populate the initial example text
-window.onload = convertMarkdown;
-document.getElementById("html-toc").style.display = 'block';
-markdownInput.style.display = 'none'
-
+    const htmlOutput = document.getElementById('html-output');
 </script>
+<script src="app-logic.js"></script>
+<script>
+    document.getElementById("html-output").style.display = 'block';
+    window.onload = main_menu();
+</script>
+
 
 <script>
   if ('serviceWorker' in navigator) {
