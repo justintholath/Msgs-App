@@ -1,5 +1,6 @@
 async function main_menu() {
-    const res = await fetch('./Sub/list.txt');
+    const url = new URL('Sub/list.txt', 'https://justintholath.github.io/Msgs-App/');
+    const res = await fetch(url);
     if (!res.ok) throw new Error(`HTTP ${res.status}`); 
     const text = await res.text();
 
