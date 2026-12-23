@@ -51,13 +51,22 @@ p {
     overflow-wrap: break-word;
 }
 
+.table-wrap {
+    width: 100%;
+    overflow-x: auto;
+}
+
 table {
     width: 100%;
     border-collapse: collapse; /* Makes borders look cleaner */
-    overflow-x: auto;
 }
 
 th, td {
     border: 1px solid black;
     padding: 5px;
 }
+
+#html-output {
+    display: block;
+}
+
