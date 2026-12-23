@@ -1,9 +1,8 @@
-const CACHE_NAME = 'v2';
+const CACHE_NAME = 'v3';
 const ASSETS = [
     './',
     './index.html',
     './styles.css',
-    './app-logic.js',
     './manifest.json'
 ];
 
