@@ -1,9 +1,0 @@
-File_01.txt
-File_02.txt
-File_03.txt
-File_04.txt
-File_05.txt
-File_06.txt
-File_07.txt
-File_08.txt
-File_09.txt
