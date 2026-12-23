@@ -1,7 +1,6 @@
-const CACHE_NAME = 'v3';
+const CACHE_NAME = 'v4';
 const ASSETS = [
     './',
-    './index.html',
     './styles.css',
     './manifest.json'
 ];
