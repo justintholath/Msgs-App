@@ -27,14 +27,16 @@ async function GoToChapter(chapterUrl) {
     const text = await res.text();
 
     const files = text.split(/\r?\n/).map(s => s.trim()).filter(Boolean);
-    const parts = [];
     
-    for (const file of files) {
-        const fileUrl = new URL(encodeURIComponent(file), chapterUrl);
-        const fileRes = await fetch(fileUrl);
-        if (!fileRes.ok) throw new Error(`HTTP ${fileRes.status} for ${fileUrl}`);
-        parts.push(await fileRes.text());
-    }
+    const parts = await Promise.all(
+        files.map(async (file) => {
+            const fileUrl = new URL(encodeURIComponent(file), chapterUrl);
+            const fileRes = await fetch(fileUrl);
+            if (!fileRes.ok) throw new Error(`HTTP ${fileRes.status} for ${fileUrl}`);
+            return fileRes.text();
+        })
+    );
+    
     const displayText = parts.join('\npb:\n');
     convertMarkdown(displayText);
 };
