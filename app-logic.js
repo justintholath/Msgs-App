@@ -10,7 +10,7 @@ async function main_menu() {
 
     for (let line_i = 0; line_i < (lines.length - 1); line_i++) {
         const line = lines[line_i]; // The current line
-        html += '<span onclick="GoToChapter(' +  '/sub/' + line + 'list.txt' 
+        html += '<span onclick="GoToChapter(' +  '"/sub/' + line + 'list.txt"' 
         html += ')" style="cursor: pointer; color: blue; text-decoration: none; font-size: 16px;">' + line + '</span><br>';
     };
 
