@@ -107,7 +107,7 @@ function markdownToHtml(markdown) {
     let cpage = 1;
     let h1_count = 1; let h2_count = 1; let h3_count = 1;
     let curr_toc_page = 1;
-    let hdr_flag = 1;
+    let hdr_flag = 0;
 
     var col_lines = "";
     let table_length = 0;
@@ -360,6 +360,7 @@ const FORMAT_PAIRS = {
     i:  ['<i>', '</i>'],
     u:  ['<u>', '</u>'],
     he: ['<span class="hebrew" lang="he" dir="rtl">', '</span>&lrm;'],
+    hl: ["<a href='", "'>link</a>"],
     g:  ['<span style="color: black; background-color: #76d598;">', '</span>'],
     rd: ['<span style="color: black; background-color: #FF8A8A;">', '</span>'],
     r:  ['<span style="float: right;">', '</span>']
@@ -370,15 +371,6 @@ const TAG_TOKEN_RE = /~(m|b1|b2|b|i|u|he|g|rd|r)~/g;
 function formatStr(outString) {
     // Fast path: plain prose with no tilde markup needs no regex or allocation work.
     if (!outString.includes('~')) return outString;
-
-    // Convert inline links (~a href=URL~label~/a~) first so their tildes don't
-    // interfere with the single-pass tag scanner below.
-    if (outString.includes('~a href') && outString.includes('~/a~')) {
-        outString = outString.replace(
-            /~a href=([^~]+)~([\s\S]*?)~\/a~/g,
-            '<a href="$1">$2</a>'
-        );
-    }
 
     // Prototype-free counter map tracking how many times each ~tag~ has appeared
     // on this line (so Object.prototype keys like "toString" can't collide).
