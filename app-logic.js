@@ -141,10 +141,19 @@ function markdownToHtml(markdown) {
                 document.title = restOfLine
                 break;
             case "h1:":
-                hdr_name = restOfLine
-                if (page_pixel == 0) {
+                if (page_pixel > 0) {
+                    html.push('<div class="container">');
+                    if (hdr_flag > 0) html.push('<p style="text-align: center;">' + hdr_name + '</p>');
+                    html.push(
+                        '<div style="height: 25px;"></div>' + page_build.join('') + '</div>',
+                        '<hr>' + refresh_page + cpage + '<hr>'
+                    ); 
+                    page_build = [];
+                    page_pixel = 0;
                     hdr_flag = 0;
+                    cpage += 1
                 };
+                hdr_name = restOfLine
                 page_build.push(
                     '<h1 id="' + 'S' + h1_count + '">' + restOfLine + '</h1>'
                 );
@@ -279,9 +288,6 @@ function markdownToHtml(markdown) {
                     if (page_pixel > 1070) {page_write_flag = 1;}
                 }; }
         };
-        if (lines[line_i + 1]?.substring(0, 3) == "h1:") {
-            page_write_flag = 1;
-        };
 
         if (page_write_flag == 1) {
             html.push('<div class="container">');
@@ -297,8 +303,8 @@ function markdownToHtml(markdown) {
         };
     };
     if (page_pixel > 0) {
+        if (hdr_flag > 0) html.push('<p style="text-align: center;">' + hdr_name + '</p>');
         html.push(
-            '<div class="container"><p style="text-align: center;">' + hdr_name + '</p><br>',
             page_build.join('') + '</div>',
             '<hr>' + refresh_page + cpage
         );
