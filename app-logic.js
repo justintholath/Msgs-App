@@ -274,10 +274,12 @@ function markdownToHtml(markdown) {
                     page_pixel += table_height;
                 } else {
                     if (line === '') {
-                        page_build.push(
-                            '<div style="height: 5px;"></div>'
-                        );
-                        page_pixel += 5;
+                        if (page_pixel > 0) {
+                            page_build.push(
+                                '<div style="height: 5px;"></div>'
+                            );
+                            page_pixel += 5;
+                        }
                     }
                     else {
                         page_build.push(
