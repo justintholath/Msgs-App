@@ -158,7 +158,8 @@ function markdownToHtml(markdown) {
                     '<h1 id="' + 'S' + h1_count + '">' + restOfLine + '</h1>'
                 );
                 toc.push(
-                    '<br><a href="#' + 'S' + h1_count + '" style="text-decoration: none;">' + restOfLine + ' ...p' + cpage + '<br>'
+                    '<br><a href="#' + 'S' + h1_count + '" style="text-decoration: none;">',
+                    restOfLine + ' ...p' + cpage + '</a><br>'
                 );
                 h1_count += 1;
                 h2_count = 1; h3_count = 1;
@@ -179,7 +180,7 @@ function markdownToHtml(markdown) {
                 );
                 toc.push(
                     '&emsp; <a href="#' + 'S' + h1_count + 'C' + h2_count + '" style="text-decoration: none;  font-size: 13px;">',
-                    restOfLine + ' ...p' + cpage + '<br>'
+                    restOfLine + ' ...p' + cpage + '</a><br>'
                 );
                 h2_count += 1; h3_count = 1;
                 toc_pixel += 15;
@@ -200,7 +201,7 @@ function markdownToHtml(markdown) {
                 toc.push(
                     '&emsp; &emsp; <a href="#' + 'S' + h1_count + 'C' + h2_count + 'P' + h3_count,
                     '" style="text-decoration: none; color: black; font-size: 12px; ">',
-                    restOfLine + ' ...p' + cpage + '<br>'
+                    restOfLine + ' ...p' + cpage + '</a><br>'
                 );
                 h3_count += 1;
                 toc_pixel += 15;
