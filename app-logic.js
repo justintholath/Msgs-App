@@ -305,6 +305,7 @@ function markdownToHtml(markdown) {
         };
     };
     if (page_pixel > 0) {
+        html.push('<div class="container">');
         if (hdr_flag > 0) html.push('<p style="text-align: center;">' + hdr_name + '</p>');
         html.push(
             page_build.join('') + '</div>',
