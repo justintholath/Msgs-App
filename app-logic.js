@@ -101,8 +101,11 @@ function markdownToHtml(markdown) {
     const escaped = markdown.replace(/[&<>]/g, ch => HTML_ESCAPE_MAP[ch]);
     const lines = (escaped + "\n").split('\n');
     
-    const main_menu_btn = '<span onclick="main_menu()" style="cursor: pointer; color: blue; text-decoration: none; font-size: 16px;">Main Menu</span>';
-    const page_label = '<span onclick="window.scrollTo(0, 0)" style="cursor: pointer; color: blue; text-decoration: none; font-size: 16px;">Page ';
+    const renderPageBar = (pageNum) =>
+    '<hr><div style="display: flex; justify-content: space-between; align-items: center;">' +
+    '<span onclick="main_menu()" style="cursor: pointer; color: blue; text-decoration: none; font-size: 16px;">Main Menu</span>' +
+    '<span onclick="window.scrollTo(0, 0)" style="cursor: pointer; color: blue; text-decoration: none; font-size: 16px;">Page ' 
+    + pageNum + '</span>' + '</div><hr>';
 
     let page_pixel = 0;
     let page_write_flag = 0;
@@ -148,7 +151,7 @@ function markdownToHtml(markdown) {
                     if (hdr_flag > 0) html.push('<p style="text-align: center;">' + hdr_name + '</p>');
                     html.push(
                         '<div style="height: 25px;"></div>' + page_build.join('') + '</div>',
-                        '<hr><div style="display: flex; justify-content: space-between; align-items: center;">' + main_menu_btn + page_label + cpage + '</span>' + '</div><hr>'
+                        renderPageBar(cpage)
                     ); 
                     page_build = [];
                     page_pixel = 0;
@@ -279,7 +282,7 @@ function markdownToHtml(markdown) {
         if (toc_pixel > 650) {
             toc.push(
                 '</div>',
-                '<hr><div style="display: flex; justify-content: space-between; align-items: center;">' + main_menu_btn + page_label + arabicToRoman(curr_toc_page, true) + '</span>' + '</div><hr>',
+                renderPageBar(arabicToRoman(curr_toc_page, true)),
                 '<div class="container">'
             );
             toc_pixel = 0; curr_toc_page += 1;
@@ -290,7 +293,7 @@ function markdownToHtml(markdown) {
             if (hdr_flag > 0) html.push('<p style="text-align: center;">' + hdr_name + '</p>');
             html.push(
                 '<div style="height: 25px;"></div>' + page_build.join('') + '</div>',
-                '<hr><div style="display: flex; justify-content: space-between; align-items: center;">' + main_menu_btn + page_label + cpage + '</span>' + '</div><hr>'
+                renderPageBar(cpage)
             ); 
             page_build = [];
             page_pixel = 0;
@@ -303,7 +306,7 @@ function markdownToHtml(markdown) {
         if (hdr_flag > 0) html.push('<p style="text-align: center;">' + hdr_name + '</p>');
         html.push(
             page_build.join('') + '</div>',
-            '<hr><div style="display: flex; justify-content: space-between; align-items: center;">' + main_menu_btn + page_label + cpage + '</span>' + '</div><hr>'
+            renderPageBar(arabicToRoman(curr_toc_page, true))
         );
     };
     if (toc.length > 0 && toc[toc.length - 1] === '<div class="container">') {
