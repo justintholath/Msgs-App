@@ -306,7 +306,7 @@ function markdownToHtml(markdown) {
         if (hdr_flag > 0) html.push('<p style="text-align: center;">' + hdr_name + '</p>');
         html.push(
             page_build.join('') + '</div>',
-            renderPageBar(arabicToRoman(curr_toc_page, true))
+            renderPageBar(cpage)
         );
     };
     if (toc.length > 0 && toc[toc.length - 1] === '<div class="container">') {
@@ -314,7 +314,7 @@ function markdownToHtml(markdown) {
     } else {
         toc.push(
             '</div>',
-            '<hr><div style="display: flex; justify-content: space-between; align-items: center;">' + main_menu_btn + page_label + arabicToRoman(curr_toc_page, true) + '</span>' + '</div><hr>'
+            renderPageBar(arabicToRoman(curr_toc_page, true))
         );
     };
     return toc.join('') + html.join('');
