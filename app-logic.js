@@ -101,7 +101,9 @@ function markdownToHtml(markdown) {
     const escaped = markdown.replace(/[&<>]/g, ch => HTML_ESCAPE_MAP[ch]);
     const lines = (escaped + "\n").split('\n');
     
-    const refresh_page = '<span onclick="window.scrollTo(0, 0)" style="cursor: pointer; color: blue; text-decoration: none; font-size: 16px;">Page </span>'
+    const main_menu_btn = '<span onclick="main_menu()" style="cursor: pointer; color: blue; text-decoration: none; font-size: 16px;">Main Menu</span>';
+    const page_label = '<span onclick="window.scrollTo(0, 0)" style="cursor: pointer; color: blue; text-decoration: none; font-size: 16px;">Page ';
+
     let page_pixel = 0;
     let page_write_flag = 0;
     let cpage = 1;
@@ -146,7 +148,7 @@ function markdownToHtml(markdown) {
                     if (hdr_flag > 0) html.push('<p style="text-align: center;">' + hdr_name + '</p>');
                     html.push(
                         '<div style="height: 25px;"></div>' + page_build.join('') + '</div>',
-                        '<hr>' + refresh_page + cpage + '<hr>'
+                        '<hr><div style="display: flex; justify-content: space-between; align-items: center;">' + main_menu_btn + page_label + cpage + '</span>' + '</div><hr>'
                     ); 
                     page_build = [];
                     page_pixel = 0;
@@ -165,14 +167,6 @@ function markdownToHtml(markdown) {
                 h2_count = 1; h3_count = 1;
                 toc_pixel += 15;
                 page_pixel += 50;
-                if (toc_pixel > 650) {
-                    toc.push(
-                        '</div>',
-                        '<hr>' + refresh_page + arabicToRoman(curr_toc_page, true) + '<hr>',
-                        '<div class="container">'
-                    );
-                    toc_pixel = 0; curr_toc_page += 1;
-                };
                 break;
             case "h2:":
                 page_build.push(
@@ -185,14 +179,6 @@ function markdownToHtml(markdown) {
                 h2_count += 1; h3_count = 1;
                 toc_pixel += 15;
                 page_pixel += 40;
-                if (toc_pixel > 650) {
-                    toc.push(
-                        '</div>',
-                        '<hr>' + refresh_page + arabicToRoman(curr_toc_page, true) + '<hr>',
-                        '<div class="container">'
-                    );
-                    toc_pixel = 0; curr_toc_page += 1;
-                };
                 break;
             case "h3:":
                 page_build.push(
@@ -206,19 +192,18 @@ function markdownToHtml(markdown) {
                 h3_count += 1;
                 toc_pixel += 15;
                 page_pixel += 40;
-                if (toc_pixel > 650) {
-                    toc.push(
-                        '</div>',
-                        '<hr>' + refresh_page + arabicToRoman(curr_toc_page, true) + '<hr>',
-                        '<div class="container">'
-                    );
-                    toc_pixel = 0; curr_toc_page += 1;
-                };
                 break;
             case "h4:":
                 page_build.push(
-                    '<h4>' + formatStr(restOfLine) + '</h4>'
+                    '<h4 id="' + 'S' + h1_count + 'C' + h2_count + 'P' + h3_count + '">' + restOfLine + '</h4>'
                 );
+                toc.push(
+                    '&emsp; &emsp; &emsp; <a href="#' + 'S' + h1_count + 'C' + h2_count + 'P' + h3_count,
+                    '" style="text-decoration: none; color: black; font-size: 10px; ">',
+                    restOfLine + ' ...p' + cpage + '</a><br>'
+                );
+                h3_count += 1;
+                toc_pixel += 12;
                 page_pixel += 30;
                 break;
             case "h5:":
@@ -291,12 +276,21 @@ function markdownToHtml(markdown) {
                 }; }
         };
 
+        if (toc_pixel > 650) {
+            toc.push(
+                '</div>',
+                '<hr><div style="display: flex; justify-content: space-between; align-items: center;">' + main_menu_btn + page_label + arabicToRoman(curr_toc_page, true) + '</span>' + '</div><hr>',
+                '<div class="container">'
+            );
+            toc_pixel = 0; curr_toc_page += 1;
+        };
+                
         if (page_write_flag == 1) {
             html.push('<div class="container">');
             if (hdr_flag > 0) html.push('<p style="text-align: center;">' + hdr_name + '</p>');
             html.push(
                 '<div style="height: 25px;"></div>' + page_build.join('') + '</div>',
-                '<hr>' + refresh_page + cpage + '<hr>'
+                '<hr><div style="display: flex; justify-content: space-between; align-items: center;">' + main_menu_btn + page_label + cpage + '</span>' + '</div><hr>'
             ); 
             page_build = [];
             page_pixel = 0;
@@ -309,7 +303,7 @@ function markdownToHtml(markdown) {
         if (hdr_flag > 0) html.push('<p style="text-align: center;">' + hdr_name + '</p>');
         html.push(
             page_build.join('') + '</div>',
-            '<hr>' + refresh_page + cpage
+            '<hr><div style="display: flex; justify-content: space-between; align-items: center;">' + main_menu_btn + page_label + cpage + '</span>' + '</div><hr>'
         );
     };
     if (toc.length > 0 && toc[toc.length - 1] === '<div class="container">') {
@@ -317,7 +311,7 @@ function markdownToHtml(markdown) {
     } else {
         toc.push(
             '</div>',
-            '<hr>' + refresh_page + arabicToRoman(curr_toc_page, true) + '<hr>'
+            '<hr><div style="display: flex; justify-content: space-between; align-items: center;">' + main_menu_btn + page_label + arabicToRoman(curr_toc_page, true) + '</span>' + '</div><hr>'
         );
     };
     return toc.join('') + html.join('');
