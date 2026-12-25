@@ -61,7 +61,7 @@ St. Athanasius stated "God is self-existent, enclosing all things, and enclosed 
 
 [16] St. Athanasius: De Decretis, Ch. 3.
 
-h2:GOD IN WHOM WE BELIEVE
+h3:GOD IN WHOM WE BELIEVE
 
 Divine knowledge to St. Clement cannot be separated from our salvation. St. Clement of Alexandria usually introduces Jesus Christ as the "Tutor." He wrote a book called Paedagogus ("The Instructor") in which he speaks of this Divine Paedagogue as the "All-healing physician of mankind.'' [18]
 
@@ -109,7 +109,7 @@ The moral prerequisite of true prayer: You don't just sing the Psalms; the Psalm
 
 The Apostle Paul instructs Timothy to present himself before God a workman that needeth not to be ashamed, rightly dividing (that is, rightly cutting with a chisel, from the Greek orthotomounta) the word of truth (II Tim. 2:15).
 
-h3:Dogmas & Sources
+h4:Dogmas & Sources
 
 The definitions of truth declared by the Church have been called, since the days of the Apostles, dogmas.
 
@@ -119,7 +119,7 @@ Dogmas are founded on the teaching of Sacred Scripture and on the Apostolic Sacr
 
 The truths of faith which are contained in the Sacred Scripture and the Apostolic Sacred Tradition give the fullness of the teaching of faith which was called by the ancient Fathers of the Church the “catholic faith,” the “catholic teaching” of the Church. The truths of Scripture and Tradition, harmoniously fused together into a single whole, define the “catholic consciousness” of the Church, a consciousness that is guided by the Holy Spirit.
 
-h3:Sacred Scripture
+h4:Sacred Scripture
 
 By “Sacred Scripture” are to be understood those books written by the Holy Prophets and Apostles under the action of the Holy Spirit; therefore they are called “Divinely inspired.”
 
@@ -131,7 +131,7 @@ The local Council of Carthage in 397, in its 33rd Canon, enumerated all of the b
 
 Likewise, St. Cyril of Jerusalem also enumerates the books of the New Testament without the slightest remark as to any kind of distinction between them in the Church. The same complete listing is to be found among the Western ecclesiastical writers, for example in Augustine. Thus, the complete canon of the New Testament books of Sacred Scripture was confirmed by the catholic voice of the whole Church. This Sacred Scripture, in the expression of St. John Damascene, is the Divine Paradise.
 
-h3:The Apostolic Tradition
+h4:The Apostolic Tradition
 
 One must keep in mind that the ancient Church carefully guarded the inward life of the Church from those outside of her; her Holy Mysteries were secret, being kept from non-Christians. When these Mysteries were performed— Baptism or the Eucharist — those outside the Church were not present; the order of the services was not written down, but was only transmitted orally; and in what was preserved in secret was contained the essential side of the faith.
 
@@ -172,7 +172,7 @@ The Apostle commands, Therefore, brethren, stand fast, and hold the traditions w
 
 The preservation of “Tradition” expresses the succession of the very essence of the Church.
 
-h3:The Catholic Consciousness of the Church
+h4:The Catholic Consciousness of the Church
 
 The Orthodox Church of Christ is the Body of Christ, a spiritual organism whose Head is Christ. It has a single spirit, a single common faith, a single and common catholic consciousness, guided by the Holy Spirit; and its reasonings are based on the concrete, definite foundations of Sacred Scripture and Sacred Apostolic Tradition. This catholic consciousness is always with the Church, but, in a more definite fashion, this consciousness is expressed in the Ecumenical Councils of the Church. he Ecumenical Councils formulated precisely and confirmed a number of the fundamental truths of the Orthodox Christian Faith, defending the ancient teaching of the Church against the distortions of heretics. The Ecumenical Councils likewise formulated numerous laws and rules governing public and private Christian church life, which are called the Church canons, and required the universal and uniform observance of them.
 
@@ -186,17 +186,80 @@ Among all the dogmatic decrees of councils, the Ecumenical Councils themselves a
 
 The decrees regarding faith which were made by a number of local councils, and also certain expositions of the faith by the Holy Fathers of the Church, are acknowledged as a guide for the whole Church and are numbered in the Second Canon of the Sixth Ecumenical Council (in Trullo).
 
-h3:Dogmas and Canons
+h4:Dogmas and Canons
 In ecclesiastical terminology dogmas are the truths of Christian teaching, the truths of faith, and canons are the prescriptions relating to Church order, Church government, the obligations of the Church hierarchy and clergy and of every Christian, which flow from the moral foundations of the evangelical and Apostolic teaching. Canon is a Greek word which literally means “a straight rod, a measure of precise direction.”
 
 My notes: Canons vs. Dogma: Even for the councils a church does accept, theologians distinguish between dogma (unchangeable truth about God and Christ) and canons (pastoral rules applied to church life). Canons are meant to be obeyed consistently, but bishops have always exercised economy (oikonomia / pastoral discretion) in how strictly they are applied—so "universal and uniform" doesn't mean blind rigidity without regard for circumstances.
 
-h3:The Works of the Holy Fathers 
+h4:The Works of the Holy Fathers 
 
 The unanimous agreement of all of the Fathers and teachers of the Church in teaching of the faith is an undoubted sign of truth.  The Patristic explanations of the truths of the faith (1) gave precision to the expression of the truths of Christian teaching and created a unity of dogmatic language; (2) added testimonies of these truths from Sacred Scripture and Sacred Tradition, and also brought forth for them arguments based on reason. 
 
 In theology, attention is also given to certain private opinions of the Holy Fathers or teachers of the Church on questions which have not been precisely defined and accepted by the whole Church. However, these opinions are not to be confused with dogmas, in the precise meaning of the word. There are some private opinions of certain Fathers and teachers which are not recognized as being in agreement with the general catholic faith of the Church, and are not accepted as a guide to faith.
 
-h3:The Truths of Faith in the Divine Services
+h4:The Truths of Faith in the Divine Services
 
+The catholic consciousness of the Church, where it concerns the teaching of faith, is also expressed in the Orthodox Divine services which have been handed down to us by the Ecumenical Church. By entering deeply into the content of the Divine service books we make ourselves firmer in the dogmatic teaching of the Orthodox Church.
+
+The content of the Orthodox Divine services is the culminating expression of the teaching of the Holy Apostles and Fathers of the Church, both in the spheres of dogma and of morals.
+
+h3:EXPOSITIONS OF CHRISTIAN TEACHING
+
+h4:Dogmatic Systems
+
+The attempt at a comprehensive exposition of the whole Christian teaching we call a “system of dogmatic theology.” A complete dogmatic system, very valuable for Orthodox theology, was compiled in the 8th century by St. John Damascene under the title Exact Exposition of the Orthodox Faith. In this work, one may say, St. Damascene summed up the whole of the theological thought of the Eastern Fathers and teachers of the Church up to the 8th century.
+
+Among Russian theologians, the most complete works of dogmatic theology were written in the 19th century by Metropolitan Macarius of Moscow (Orthodox Dogmatic Theology, two volumes), by Philaret, Archbishop of Chernigov (Orthodox Dogmatic Theology, in two parts), by Bishop Sylvester, rector of the Kiev Theological Academy (Essay in Orthodox Dogmatic Theology, with an Historical Exposition of the Dogmas, five volumes), by Archpriest N. Malinovsky (Orthodox Dogmatic Theology, four volumes, and A Sketch of Orthodox Dogmatic Theology in two parts), and by Archpriest P. Svietlov (The Christian Teaching of Faith: An Apologetic Exposition)
+
+h3:DOGMATIC THEOLOGY
+
+In the teaching of the faith, it is the thinking of the Holy Apostles that was and remains the standard of the fullness and wholeness of the Christian worldview. A Christian of the 20th century cannot develop more completely or go deeper into the truths of the faith than the Apostles. Therefore, any attempt that is made —whether by individuals or in the name of dogmatic theology itself — to reveal new Christian truths, or new aspects of the dogmas handed down to us, or a new understanding of them, is completely out of place. The aim of dogmatic theology as a branch of learning is to set forth, with firm foundation and proof, the Orthodox Christian teaching which has been handed down.
+
+Certain complete works of dogmatic theology set forth the thinking of the Fathers of the Church in an historical sequence. Thus, for example, the above-mentioned Essay in Orthodox Dogmatic Theology by Bishop Sylvester is arranged in this way. The historical sequence of the teaching of the Fathers gives a complete view of the dogmas of the faith and the fullness of the proofs of their truth.
+
+This does not mean that the theological exposition of dogmas must take an unalterable form. Theology naturally takes into consideration the inquiries of each age, answers them, and sets forth the dogmatic truths accordingly. In this sense, one may speak about the development of dogmatic theology as a branch of learning. But there are no sufficient grounds for speaking about the development of the Christian teaching of faith itself.
+
+h4:Dogmatics and Faith
+
+Dogmatic theology is for the believing Christian. In itself it does not inspire faith, but presupposes that faith already exists in the heart.
+
+Faith, and more precisely faith in the Son of God Who has come into the world, is the cornerstone of Sacred Scripture; it is the cornerstone of one’s personal salvation; and it is the cornerstone of theology.
+
+All Christian theologizing must begin with the confession of faith. Under this condition theologizing is not an abstract mental exercise, not an intellectual dialectics, but a dwelling of one’s thought in Divine truths, a directing of the mind and heart towards God, and a recognition of God’s love. For an unbeliever theologizing is without effect, because Christ Himself, for unbelievers, is a stone of stumbling and a rock of offense (I Peter 2:7–8; see Matt. 21:44).
+
+h4:Theology and Science; Theology and Philosophy
+
+Dogmatic theology is founded upon living and holy faith. Here the starting point is faith. However, the manners and methods of study are one and the same in both spheres; the study of facts, and deductions drawn from them. In theology the deductions come from the study of Sacred Scripture and Sacred Tradition.
+
+Philosophy is erected upon purely rational foundations and upon the deductions of the experimental sciences, to the extent that the experimental sciences are capable of being used for the higher questions of life; while theology is founded upon Divine Revelation. They must not be confused; theology is not philosophy even when it plunges our thinking into profound or elevated subjects of Christian faith which are difficult to understand
+
+h1:PART I: GOD IN HIMSELF
+
+The course of dogmatic theology is divided into two basic parts: into the teaching (1) about God in Himself and (2) about God in His manifestation of Himself as Creator, Providence, Saviour of the world, and Perfecter of the destiny of the world.
+
+h2:Our Knowledge of God
+
+h3:THE DOGMA OF FAITH
+
+THE first word of our Christian Symbol of Faith is “I believe.” All of our Christian confession is based upon faith. God is the first object of Christian belief.
+
+To believe in God signifies not only to acknowledge God with the mind, but also to strive towards Him with the heart.
+
+h4:Belief or Faith as an Attribute of the Soul
+
+Christian faith is a mystical revelation in the human soul. It is broader, more powerful, closer to reality than thought. It is more complex than separate feelings. It contains within itself the feelings of love, fear, veneration, reverence, and humility. 
+
+Likewise, it cannot be called a manifestation of the will, for although it moves mountains, the Christian renounces his own will when he believes, and entirely gives himself over to the will of God: “May Thy will be done in me, a sinner.” 
+
+The path to faith lies in the heart; it is inseparable from pure, sacrificial love - faith which worketh by love (Gal. 5:6).
+
+Of course, Christianity is bound up also with knowledge of the mind; it gives a worldview. But if it remained only a worldview, its power to move would vanish. Without faith it would not be the living bond between heaven and earth. Christian belief is something much greater than the “persuasive hypothesis” which is the kind of belief usually encountered in life.
+
+h4:The Power of Faith
+
+The Church of Christ is founded upon faith as upon a rock which does not shake beneath it. By faith the saints conquered kingdoms, performed righteous deeds, closed the mouths of lions, quenched the power of fire, escaped the sharp sword, were strengthened in infirmity (Heb. 11:33–38). Being inspired by faith, Christians went to torture and death with joy. Faith is a rock, but a rock that is impalpable, free of heaviness and weight, that draws one upward and not downward.
+
+He that believeth on Me, as the Scripture hath said, out of his belly shall flow rivers of living water, said the Lord (John 7:38); and the preaching of the Apostles, a preaching in the power of the word, in the power of the Spirit, in the power of signs and wonders, was a living testimony of the truth of the words of the Lord. Such is the mystery of living Christian faith.
+
+h4:The Source of Faith
 
