@@ -1,5 +1,5 @@
 Dogmatic_Theology      ||1
-Patristic_Exegesis_2   ||0
-Biblical_Hebrew        ||0
+Patristic_Exegesis_2   ||1
+Biblical_Hebrew        ||1
 Bioethics              ||9
 Speech                 ||1
