@@ -146,7 +146,7 @@ function markdownToHtml(markdown) {
                 document.title = restOfLine
                 break;
             case "h1:":
-                if (page_pixel > 0) {
+                if (page_pixel > 100) {
                     html.push('<div class="container">');
                     if (hdr_flag > 0) html.push('<p style="text-align: center;">' + hdr_name.join(': ') + '</p>');
                     html.push(
@@ -183,6 +183,7 @@ function markdownToHtml(markdown) {
                 h2_count += 1; h3_count = 1;
                 toc_pixel += 15;
                 page_pixel += 40;
+                page_write_flag = 2;
                 break;
             case "h3:":
                 page_build.push(
@@ -196,6 +197,7 @@ function markdownToHtml(markdown) {
                 h3_count += 1;
                 toc_pixel += 15;
                 page_pixel += 40;
+                page_write_flag = 2;
                 break;
             case "h4:":
                 page_build.push(
@@ -209,12 +211,14 @@ function markdownToHtml(markdown) {
                 h3_count += 1;
                 toc_pixel += 12;
                 page_pixel += 30;
+                page_write_flag = 2;
                 break;
             case "h5:":
                 page_build.push(
                     '<h5>' + formatStr(restOfLine) + '</h5>'
                 );
                 page_pixel += 25;
+                page_write_flag = 2;
                 break;
             case "hr:":
                 page_build.push(
@@ -276,7 +280,7 @@ function markdownToHtml(markdown) {
                         );
                         page_pixel += (Math.ceil((line.length + 1) / 94)) * 15;
                     }
-                    if (page_pixel > 1070) {page_write_flag = 1;}
+                    if (page_write_flag == 0 && page_pixel > 1070) {page_write_flag = 1;}
                 }; }
         };
 
