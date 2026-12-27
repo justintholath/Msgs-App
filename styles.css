@@ -23,14 +23,44 @@ h1 {
 h2, h3, h4, h5 {
     text-align: left;
     margin-bottom: 0px;
-    padding: 10px 0;
     margin-left: 0;
 }
 
-h2 { font-size: 21px; line-height: 22px; margin-top: 18px; }
-h3 { font-size: 20px; line-height: 21px; margin-top: 16px; }
-h4 { font-size: 19px; line-height: 20px; margin-top: 14px; }
-h5 { font-size: 18px; line-height: 19px; margin-top: 10px; }
+/* H2: Major Section — Full-width bottom rule + larger size jump */
+h2 {
+    font-size: 19px;
+    line-height: 22px;
+    margin-top: 18px;
+    padding: 8px 0 4px 0;
+    border-bottom: 1.5px solid #333;
+}
+
+/* H3: Sub-section — Left accent bar + medium size */
+h3 {
+    font-size: 17px;
+    line-height: 19px;
+    margin-top: 16px;
+    padding: 4px 0 4px 10px;
+    border-left: 3px solid #555;
+}
+
+/* H4: Minor Heading — Bold + italic (or uppercase) at near-body size */
+h4 {
+    font-size: 15.5px;
+    line-height: 18px;
+    margin-top: 14px;
+    padding: 6px 0 2px 0;
+    font-style: italic;
+}
+
+/* H5: Inline/Run-in or subtle sub-label */
+h5 {
+    font-size: 15px;
+    line-height: 17px;
+    margin-top: 10px;
+    padding: 4px 0 0 0;
+    text-decoration: underline;
+}
 
 p {
     font-family: Verdana, sans-serif;
