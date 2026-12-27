@@ -117,7 +117,7 @@ function markdownToHtml(markdown) {
     var col_lines = "";
     let table_length = 0;
     let table_last_width = 0;
-    let hdr_name = ""
+    const hdr_name = ["",""]
     let table_height = 30
 
     const toc = [];
@@ -148,7 +148,7 @@ function markdownToHtml(markdown) {
             case "h1:":
                 if (page_pixel > 0) {
                     html.push('<div class="container">');
-                    if (hdr_flag > 0) html.push('<p style="text-align: center;">' + hdr_name + '</p>');
+                    if (hdr_flag > 0) html.push('<p style="text-align: center;">' + hdr_name.join(': ') + '</p>');
                     html.push(
                         '<div style="height: 25px;"></div>' + page_build.join('') + '</div>',
                         renderPageBar(cpage)
@@ -158,7 +158,7 @@ function markdownToHtml(markdown) {
                     hdr_flag = 0;
                     cpage += 1
                 };
-                hdr_name = restOfLine
+                hdr_name [0] = restOfLine
                 page_build.push(
                     '<h1 id="' + 'S' + h1_count + '">' + restOfLine + '</h1>'
                 );
@@ -172,6 +172,7 @@ function markdownToHtml(markdown) {
                 page_pixel += 50;
                 break;
             case "h2:":
+                hdr_name [1] = restOfLine
                 page_build.push(
                     '<h2 id="' + 'S' + h1_count + 'C' + h2_count + '">' + restOfLine + '</h2>'
                 );
@@ -290,7 +291,7 @@ function markdownToHtml(markdown) {
                 
         if (page_write_flag == 1) {
             html.push('<div class="container">');
-            if (hdr_flag > 0) html.push('<p style="text-align: center;">' + hdr_name + '</p>');
+            if (hdr_flag > 0) html.push('<p style="text-align: center;">' + hdr_name.join(': ') + '</p>');
             html.push(
                 '<div style="height: 25px;"></div>' + page_build.join('') + '</div>',
                 renderPageBar(cpage)
@@ -303,7 +304,7 @@ function markdownToHtml(markdown) {
     };
     if (page_pixel > 0) {
         html.push('<div class="container">');
-        if (hdr_flag > 0) html.push('<p style="text-align: center;">' + hdr_name + '</p>');
+        if (hdr_flag > 0) html.push('<p style="text-align: center;">' + hdr_name.join(': ') + '</p>');
         html.push(
             page_build.join('') + '</div>',
             renderPageBar(cpage)
