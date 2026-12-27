@@ -269,7 +269,7 @@ function markdownToHtml(markdown) {
                     if (line === '') {
                         if (page_pixel > 0) {
                             page_build.push(
-                                '<div style="height: 5px;"></div>'
+                                '<div style="height: 13px;"></div>'
                             );
                             page_pixel += 5;
                         }
