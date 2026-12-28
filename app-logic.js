@@ -156,7 +156,7 @@ function markdownToHtml(markdown) {
             case "h1:":
                 if (page_pixel > 100) {
                     html.push('<div class="container">');
-                    if (hdr_flag > 0) html.push('<p style="text-align: center;">' + hdr_name.join(': ') + '</p>');
+                    if (hdr_flag > 0) html.push('<p class="page-header">' + hdr_name.join(': ') + '</p>');
                     html.push(
                         '<div style="height: 25px;"></div>' + page_build.join('') + '</div>',
                         renderPageBar(cpage)
@@ -316,7 +316,7 @@ function markdownToHtml(markdown) {
                 
         if (page_control_flag >= 999) {
             html.push('<div class="container">');
-            if (hdr_flag > 0) html.push('<p style="text-align: center;">' + hdr_name.join(': ') + '</p>');
+            if (hdr_flag > 0) html.push('<p class="page-header">' + hdr_name.join(': ') + '</p>');
             html.push(
                 '<div style="height: 25px;"></div>' + page_build.join('') + '</div>',
                 renderPageBar(cpage)
@@ -330,7 +330,7 @@ function markdownToHtml(markdown) {
     };
     if (page_pixel > 0) {
         html.push('<div class="container">');
-        if (hdr_flag > 0) html.push('<p style="text-align: center;">' + hdr_name.join(': ') + '</p>');
+        if (hdr_flag > 0) html.push('<p class="page-header">' + hdr_name.join(': ') + '</p>');
         html.push(
             page_build.join('') + '</div>',
             renderPageBar(cpage)
