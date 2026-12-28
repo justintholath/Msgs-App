@@ -98,6 +98,15 @@ const TABLE_COL_WIDTHS = {
 const HTML_ESCAPE_MAP = { '&': '&amp;', '<': '&lt;', '>': '&gt;' };
 
 function markdownToHtml(markdown) {
+
+    const isMobile = window.innerWidth <= 600;
+    const MAX_PAGE_PIXEL = isMobile ? 600 : 950;
+    const MAX_TOC_PIXEL  = isMobile ? 420 : 650;
+    const CHARS_PER_LINE = isMobile ? 45 : 94;
+    const LINE_PX = isMobile ? 21 : 15; // Accounts for taller wrapped lines on mobile
+    const indentSingle = isMobile ? 10 : 18;
+    const indentDouble = isMobile ? 20 : 36;
+
     const escaped = markdown.replace(/[&<>]/g, ch => HTML_ESCAPE_MAP[ch]);
     const lines = (escaped + "\n").split('\n');
     
@@ -108,7 +117,7 @@ function markdownToHtml(markdown) {
     + pageNum + '</span>' + '</div><hr>';
 
     let page_pixel = 0;
-    let page_write_flag = 0;
+    let page_control_flag = -2;
     let cpage = 1;
     let h1_count = 1; let h2_count = 1; let h3_count = 1;
     let curr_toc_page = 1;
@@ -118,7 +127,7 @@ function markdownToHtml(markdown) {
     let table_length = 0;
     let table_last_width = 0;
     const hdr_name = ["",""]
-    let table_height = 30
+    let table_height = 30;
 
     const toc = [];
     const html = [];
@@ -132,7 +141,6 @@ function markdownToHtml(markdown) {
 
     for (let line_i = 0; line_i < (lines.length - 1); line_i++) {
         const line = lines[line_i]; // The current line
-        page_write_flag = 0;
 
         const hdr_chk = line?.substring(0, 3) ?? ''; // Returns '' instead of undefined
         const restOfLine = line?.slice(3) ?? '';
@@ -170,6 +178,7 @@ function markdownToHtml(markdown) {
                 h2_count = 1; h3_count = 1;
                 toc_pixel += 15;
                 page_pixel += 50;
+                page_control_flag = -2;
                 break;
             case "h2:":
                 hdr_name [1] = restOfLine
@@ -183,7 +192,7 @@ function markdownToHtml(markdown) {
                 h2_count += 1; h3_count = 1;
                 toc_pixel += 15;
                 page_pixel += 40;
-                page_write_flag = 2;
+                page_control_flag = -2;
                 break;
             case "h3:":
                 page_build.push(
@@ -197,7 +206,7 @@ function markdownToHtml(markdown) {
                 h3_count += 1;
                 toc_pixel += 15;
                 page_pixel += 40;
-                page_write_flag = 2;
+                page_control_flag = -2;
                 break;
             case "h4:":
                 page_build.push(
@@ -211,42 +220,52 @@ function markdownToHtml(markdown) {
                 h3_count += 1;
                 toc_pixel += 12;
                 page_pixel += 30;
-                page_write_flag = 2;
+                page_control_flag = -2;
                 break;
             case "h5:":
                 page_build.push(
                     '<h5>' + formatStr(restOfLine) + '</h5>'
                 );
                 page_pixel += 25;
-                page_write_flag = 2;
+                page_control_flag = -2;
                 break;
             case "hr:":
                 page_build.push(
                     '<hr style="height: 1px; background-color: grey; border: none; margin-top: 0px; margin-bottom: 0px;">'
                 );
                 page_pixel += 1;
+                page_control_flag ++;
                 break;
             case "in:":
             case "ip:":
                 page_build.push(
-                    '<p style="margin-left: 18px;">' + formatStr(restOfLine) + '</p>'
+                    `<p style="margin-left: ${indentSingle}px;">` + formatStr(restOfLine) + '</p>'
                 );
                 page_pixel += (Math.ceil(line.length / 95)) * 15 + 8;
+                page_control_flag ++;
                 break;
             case "iq:":
                 page_build.push(
-                    '<p style="margin-left: 36px;">' + formatStr(restOfLine) + '</p>'
+                    `<p style="margin-left: ${indentDouble}px;">` + formatStr(restOfLine) + '</p>'
                 );
                 page_pixel += (Math.ceil(line.length / 90)) * 15 + 8;
+                page_control_flag ++;
                 break;
             case "ln:":
-                page_build.push(
-                    '<p style="margin-left: 18px;">' + '<br>' + '</p>'
-                );
+                page_build.push('<br>');
                 page_pixel += (Math.ceil(line.length / 95)) * 15 + 8;
+                page_control_flag ++;
+                break;
+            case "-- ":
+                page_build.push(
+                    '<div class="bullet-line">&bull; ' + formatStr(restOfLine) + '</div>'
+                );
+                page_control_flag ++;
+                page_pixel += (Math.ceil((line.length + 1) / CHARS_PER_LINE)) * LINE_PX + 4;
+                if (page_control_flag >= 0 && page_pixel > MAX_PAGE_PIXEL) {page_control_flag = 999;}
                 break;
             case "pb:":
-                page_write_flag = 1;
+                page_control_flag = 999;
                 break;
             default: {
                 const colWidth = hdr_chk[2] === ':' ? TABLE_COL_WIDTHS[hdr_chk.slice(0, 2)] : undefined;
@@ -265,26 +284,28 @@ function markdownToHtml(markdown) {
                         `<td style="width: ${lastWidth}%; text-align: left; border: none">${formatStr(cols[lastIdx])}</td></tr></table>`
                     );
                     page_pixel += table_height;
+                    page_control_flag = 0;
                 } else {
                     if (line === '') {
                         if (page_pixel > 0) {
                             page_build.push(
                                 '<div style="height: 13px;"></div>'
                             );
-                            page_pixel += 5;
+                            page_pixel += 13;
                         }
                     }
                     else {
                         page_build.push(
-                            formatStr(line + '<br>')
+                            formatStr(line) + '<br>'
                         );
-                        page_pixel += (Math.ceil((line.length + 1) / 94)) * 15;
+                        page_control_flag ++;
+                        page_pixel += (Math.ceil((line.length + 1) / CHARS_PER_LINE)) * LINE_PX;
                     }
-                    if (page_write_flag == 0 && page_pixel > 1070) {page_write_flag = 1;}
+                    if (page_control_flag >= 0 && page_pixel > MAX_PAGE_PIXEL) {page_control_flag = 999;}
                 }; }
         };
 
-        if (toc_pixel > 650) {
+        if (toc_pixel > MAX_TOC_PIXEL) {
             toc.push(
                 '</div>',
                 renderPageBar(arabicToRoman(curr_toc_page, true)),
@@ -293,7 +314,7 @@ function markdownToHtml(markdown) {
             toc_pixel = 0; curr_toc_page += 1;
         };
                 
-        if (page_write_flag == 1) {
+        if (page_control_flag >= 999) {
             html.push('<div class="container">');
             if (hdr_flag > 0) html.push('<p style="text-align: center;">' + hdr_name.join(': ') + '</p>');
             html.push(
@@ -304,6 +325,7 @@ function markdownToHtml(markdown) {
             page_pixel = 0;
             hdr_flag = 1;
             cpage += 1
+            page_control_flag = -2;
         };
     };
     if (page_pixel > 0) {
