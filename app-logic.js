@@ -258,7 +258,7 @@ function markdownToHtml(markdown) {
                 break;
             case "-- ":
                 page_build.push(
-                    '<div class="bullet-line">&bull; ' + formatStr(restOfLine) + '</div>'
+                    '<div class="bullet-line">' + formatStr(restOfLine) + '</div>'
                 );
                 page_control_flag ++;
                 page_pixel += (Math.ceil((line.length + 1) / CHARS_PER_LINE)) * LINE_PX + 4;
