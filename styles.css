@@ -72,6 +72,13 @@ p {
     text-align: justify;
 }
 
+.bullet-line {
+    padding-left: 2ch;
+    text-indent: -2ch;
+    margin-top: 0;
+    margin-bottom: 4px;
+}
+
 .container {
     width: 100%;
     max-width: 800px;
