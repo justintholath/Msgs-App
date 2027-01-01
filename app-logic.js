@@ -167,7 +167,7 @@ function markdownToHtml(markdown) {
                     hdr_flag = 0;
                     cpage += 1
                 };
-                hdr_name [0] = restOfLine
+                hdr_name [0] = restOfLine; hdr_name [1] = "";
                 page_build.push(
                     '<h1 id="' + 'S' + h1_count + '">' + restOfLine + '</h1>'
                 );
