@@ -20,20 +20,21 @@ async function main_menu() {
 
     for (const line of lines) {
         const [rawFolder, rawCount = '0'] = line.split('||').map(s => s.trim());
+        const convFolder = escapeHtmlAttr(rawFolder);
         const fileCount = parseInt(rawCount, 10) || 0;
-        const chapterUrl = new URL(`Sub/${encodeURIComponent(rawFolder)}/`, BASE_URL).href;
 
-        html += `<span onclick="GoToChapter('${escapeHtmlAttr(chapterUrl)}', ${fileCount})" `
+        html += `<span onclick="GoToChapter('${encodeURIComponent(convFolder)}', ${fileCount})" `
             + `style="cursor:pointer;color:blue;text-decoration:none;font-size:16px;">`
-            + `${escapeHtmlAttr(rawFolder)}</span><br>`;
+            + `${convFolder}</span><br>`;
     }
 
     html += '</div>';
     htmlOutput.innerHTML = html;
 }
 
-async function GoToChapter(chapterUrl, fileCount = 0) {
+async function GoToChapter(convFolder, fileCount = 0) {
     const count = Number(fileCount) || 0;
+    const chapterUrl = new URL(`Sub/${convFolder}/`, BASE_URL).href;
 
     if (count === 0) {
         htmlOutput.innerHTML = '<div class="container">No files listed for this section.</div>';
@@ -45,7 +46,7 @@ async function GoToChapter(chapterUrl, fileCount = 0) {
     const files = [];
     for (let i = 1; i <= count; i++) {
         const num = String(i).padStart(3, '0');
-        files.push(`File_${num}.txt`);
+        files.push(`${convFolder}_${num}.txt`);
     }
 
     try {
