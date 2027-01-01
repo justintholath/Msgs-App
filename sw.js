@@ -1,9 +1,11 @@
-const CACHE_NAME = 'v17';
+const CACHE_NAME = 'v18';
 const ASSETS = [
     './',
     './index.html',
-    './styles.css',
-    './app-logic.js',
+    './js/styles.css',
+    './js/app-logic.js',
+    './js/sub.html',
+    './js/app-sub-logic.js',
     './manifest.json'
 ];
 
