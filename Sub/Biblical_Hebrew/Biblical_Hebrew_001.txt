@@ -1,0 +1,984 @@
+h0:Learn Hebrew
+h1:1. Learning to Speak, Part 1
+
+h2:1.1 The Alphabet
+
+Aleph - bet - gimel - dalet
+heh - waw - zayin
+het - tet - yod
+kaph - lamed - mem - nun
+samek - ayin - pe(h) - tsade
+qoph - resh - sin - shin - taw
+
+h2:1.2 Begadkephat 
+After a consonant - stop - indicated by a "hard sound" - dagesh lene
+After a vowel - spirant
+
+h2:1.3 Vowels
+Class 'a':
+t3: patah (~he~ בַּ ~he~) || short ||
+t3: qames (~he~ בָּ ~he~) || long  || father
+
+class 'i':
+t3: segol (~he~ בֶּ ~he~) || short || bet
+t3: sere  (~he~ בֵּ ~he~) || long  || they
+t3: hireq (~he~ בִּ ~he~) || short or long || hit / unique
+
+class 'u':
+t3: qames hatup (~he~ בָּ ~he~) || short || pot
+t3: holem (~he~ בֹּ ~he~) || long || pole
+t3: qibbus (~he~ בֻּ ~he~) || short or long || put / rule
+
+h2:1.5 Syllables
+Syllable begins with a consonant. Exception is conjunction ~he~ וּ~he~
+Each syllable contains one & only one vowel
+Vocal shewa is considered a vowel for syllabification
+Open syllable - ends in a vowel
+Closed syllable - ends in a consonant
+
+pb:-----------------------------------------------------------------------------------------------------------------------------------
+
+h1:Adjectives
+h2:2.1 Dagesh Forte
+Begadkephat letters can be either dagesh forte or dagesh lene.
+
+Spirants cannot double. Only stops can double.
+
+if begadkephat follows a vowel, it is always dagesh forte
+if begadkephat follows a consonant, it is usually be dagesh lene
+
+h2:2.2 Assimilation of nun
+
+Often assimilated into the following ~b~consonant~b~ - which becomes dagesh forte
+
+h2:2.3.1 Vocal Shewa
+
+On a consonant that begins a word
+Second of the two shewas that immediately follow each other
+On a consonant with a dagesh forte
+If a long vowel, then consonent with shewa
+
+- Vocal shewa comes in an open syllable
+
+h2:2.3.2 Silent Shewa
+At the end of the word, even if it follows another Shewa
+First of two Shewa
+If a short vowel, then consonent with shewa
+
+- Silent shewa comes at the end of a closed syllable
+
+h2:2.4 Compound Shewa and Gutturals
+
+Gutturals - Aleph, heh, het, ayin
+
+Compound or composite shewa - hatep-patah ~he~הֲ~he~, hatep-segol ~he~הֱ~he~, hatep-qames ~he~הֳ~he~ (o as in pot)
+
+h2:2.5 Qames and Qames hatup
+
+Qames hatup - in a closed unaccented syllable (eg. hok | mah meaning 'wisdom')
+Exception are marked with a metheg (a vertical line) - indicates qames instead
+
+pb:-----------------------------------------------------------------------------------------------------------------------------------
+
+h2:2.6 Matres Lectionis
+t2:  ~he~  בָּה ~he~ || father || qames heh
+t2:  ~he~  בֶּה ~he~ || bet    || segol heh
+t2:  ~he~  בֵּה ~he~ || they   || sere heh
+t2:  ~he~  בֹּה ~he~ || pole   || holem heh
+t2:  ~he~  בִּי ~he~ || unique || hireq yod
+t2:  ~he~  בֶּי ~he~ || bet    || segol yod
+t2:  ~he~  בֵּי ~he~ || they   || sere yod
+t2:  ~he~  בּוֹ ~he~ || pole   || holem waw
+t2:  ~he~  בּוּ ~he~ || rule   || shureq
+
+Heh serves as a mater only at the end of the word
+Others can serve in the middle or at the end
+
+When 'heh' at the end of the word is a consonant, it will often have a dot called a mappiq ~he~הּ~he~.
+
+Writing a word with matres is termed full spelling or full writing; without matres is termed defective spelling or defective writing
+ 
+pb:-----------------------------------------------------------------------------------------------------------------------------------
+
+h2:2.7 Adjectives
+t3:           || Singular        || Plural
+t3: Masculine || ~he~ טוֹב ~he~   || ~he~ טוֹבִים ~he~
+t3: Feminine  || ~he~ טוֹבָה ~he~ || ~he~  טוֹבוֹת ~he~
+
+h2:4.1 Noun Paradigm 6.3 Irregular Plurals
+t3:           || Singular        || Dual             || Plural
+t3: Masculine || ~he~ סוּס ~he~ || ~he~ סוּסַיִם ~he~ || ~he~ סוּסִים ~he~ 
+t3: Feminine || ~he~ סוּסָה ~he~ || ~he~ טוּטָתַיִם ~he~ || ~he~ טוּטוֹת ~he~ 
+
+The lexical form of a noun is masculine or feminine singular.
+
+tq:           || Singular     || Plural          || Gloss for Singular
+tq: Feminine  || ~he~ אֶרֶץ ~he~|| ~he~ אֲרָצוֹת ~he~ || earth, ground; land, country
+tq: Feminine  || ~he~ יָד ~he~ || ~he~ יָדוֹת ~he~  || hand
+tq: Masculine || ~he~אָב~he~   || ~he~אָבוֹת~he~    || father
+tq: Masculine || ~he~אִישׁ~he~  || ~he~אֲנָשִׁים~he~   || man
+
+These two above does not show typical feminine (qames heh / taw) ending in singular form.
+
+Two nouns existing exclusively in dual are~he~  מַיִם  ~he~ and ~he~שָׂמיִם~he~
+
+h2:4.2 Vowel contraction - page 46
+Plural of eye/spring and trouble/disaster
+
+h2:4.4 The definite article heh-patah - Page 46
+
+h2:4.5 Gutturals and resh
+Compensatory Lengthening - Page 47
+Virtual doubling - Page 48
+
+h2:4.6 Adjective Agreement Rules
+Adjectives always agree in gender and number with the nouns they modify
+But may or may not agree with the noun in definiteness
+
+~b~Attributive Adjective:~b~ gives a description of the noun
+~he~אֶרֶֶץ טוֹבָה~he~ a good land - Exod. 3:8
+~he~הַדֶּרֶךְ הַטּוֹבָ~he~ the good way - 2 Chron. 6:27
+
+~b~Predicate Adjective:~b~ makes a statement about a noun
+~he~טוֹבָה הָאָרֶץ~he~ The land is good - Deut. 1:25
+
+~b~Substantive Adjective:~b~ is used as a noun
+~he~טוֹב~he~ a good man - Prov. 12:2
+~he~הַטּוֹב~he~ the good - Deut 12:28
+
+pb:-----------------------------------------------------------------------------------------------------------------------------------
+
+h1:Qal
+
+h2:3.2 Qal Perfect 5.1 Imperfect 7.3 Qal Imperative 9.2 Qal Active Participle
+th:     || ~b~Perfect  ~b~    || ~b~Imperfect~b~   || ~b~Imperative ~b~ || ~b~Active Participle~b~ || ~b~Passive Participle~b~ 
+th: 3ms || ~he~ קָטַל ~he~      || ~he~  יִקְטֹל  ~he~  ||                   || ms-~he~ קֹטֵל ~he~        || ~he~ קָטוּל ~he~ 
+th: 3fs || ~he~ קָטְלָה ~he~     || ~he~   תִּקְטֹל ~he~  ||                   || fs-~he~ קֹטֶלֶת ~he~       || ~he~ קְטוּלָה ~he~
+th: 2ms || ~he~ קָטַלְתָּ ~he~     || same as 3fs       || ~he~   קְטֹל ~he~   || fs-~he~ קֹטְלָה ~he~       ||
+th:     || stress tet         ||                   ||                   ||  (alt. form)            ||
+th: 2fs || ~he~ קָטַלְתְּ ~he~     || ~he~  תִּקְטְלִי  ~he~ || ~he~ קִטְלִי ~he~    ||                         ||
+th: 1cs || ~he~ קָטַלְתִּי ~he~    || ~he~ אֶקְטֹל ~he~    ||                   ||                         ||
+th:     || stress tet         ||                   ||                   ||                         ||
+th: 3mp || ~he~קָטְלוּ ~he~(3cp) || ~he~  יִקְטְלוּ ~he~  ||                   || mp-~he~ קֹטְלִים ~he~      || ~he~ קִטוּלִים ~he~
+th: 3fp || 3cp                || ~he~  תִּקְטֹלְנָה ~he~ ||                   || fp-~he~ קֹטְלוֹת ~he~      || ~he~ קְטוּלוֹת ~he~ 
+th:     ||                    || stress tet        ||                   ||                         || 
+th: 2mp || ~he~ קְטַלְתֶּם ~he~    || ~he~   תִּקְטְלוּ ~he~ || ~he~  קִטְלוּ  ~he~  ||                         ||
+th: 2fp || ~he~ קְטַלְתֶּן ~he~    || same as 3fp       || ~he~ קְטֹלְנָה ~he~   ||                         ||
+th: 1cp || ~he~ קָטַלְנוׁ ~he~    || ~he~  נִקְטֹל  ~he~  ||                   ||                         ||
+th:     || stress tet         ||                   ||                   ||                         ||
+
+~b~Qal Perfect:~b~ 
+Perfect conjugation or suffix conjugation
+2mp & 2fp - propretonic vowel reduction for open syllables (qames and sere)
+when there no propretonic vowel reduction, a sere (not a qames) in a pretonic open syllable reduce to vocal shewa
+if the consonant is guttural, qames or sere reduces to compound shewa
+
+Perfect indicates (1) simple past (2) continuous state - I love (3) present perfect - have given (4) pluperfect - had given (5) Stative - why are you angry? 
+Section 3.7 Page 35 for reference
+
+~b~Qal Imperfect:~b~ 
+The Imperfect Conjugation is also termed as prefix conjugation
+The theme vowel is reduced to a shewa in an unstressed syllable
+Two potential theme vowels for imperfect - holem or patah 
+
+t3:                     || ~b~Qal Perfect~b~             || ~b~Qal Imperfect ~b~
+t3: Dynamic verb        || ~he~ קָטַל ~he~                 || ~he~  יִקְטֹל  ~he~
+t3: Stative or Dynamic  || ~he~ כָּבֵד ~he~ (be heavy)      || ~he~ יִכְבַּד ~he~
+
+~b~Paragogic nun~b~ can follow imperfect 3mp & 2mp forms. ~he~  יִקְטְלוּ ~he~ and ~he~  יִקְטְלוּן ~he~ are both 3mp 
+
+pb:-----------------------------------------------------------------------------------------------------------------------------------
+
+h2:5.2 Translation of Qal Imperfect - 58
+h2:5.3 Quiescent Aleph - 59
+h2:5.4 Furtive Patah - 60
+
+h2:6.1 Segolate Nouns - 69
+h2:6.2 Germinate Nouns -70
+
+pb:-----------------------------------------------------------------------------------------------------------------------------------
+
+h2:6.4 Prefixed Prepositions - 71
+The three inseparable prepositions are:
+t2:~he~בְּ~he~ || in, with, by
+t2:~he~כְּ~he~ || like, as, according to
+t2:~he~לְ~he~ || to, for
+
+Most cases - applied without a change:
+t2:~he~בְּבַיִת~he~ || in a house
+t2:~he~כְּאָח~he~ || like a brother
+t2:~he~לְמֶלֶךְ~he~ || for a king
+
+~b~Special Case 1:~b~
+t2:~he~הַבַּיִת~he~|| + ~he~בְּ~he~ = ||~he~בַּבַּיִת~he~
+t2:~he~הָאָח~he~ || + ~he~כְּ~he~ = ||~he~כָּאָח~he~
+t2:~he~הַמֶּלֶךְ~he~|| + ~he~לְ~he~ = ||~he~לַמֶּלֶךְ~he~
+
+heh dropped. dagesh retained. vowel moves to preposition
+
+~b~Special Case 2:~b~
+t2:~he~מְלָכִים~he~|| + ~he~לְ~he~ = ||~he~לִמְלָכִים~he~
+
+Rule of shewa: In most cases, two vocal shewas cannot exist side by side. first shewa becomes hireq. second shewa goes silent closing the syllable.
+
+Exception:
+
+t2:~he~יְהוּדָה~he~|| + ~he~לְ~he~ = ||~he~לִיהוּדָה~he~
+
+~b~Special Case 3:~b~
+
+t2:~he~עֲבָדִים~he~|| + ~he~בְּ~he~ = ||~he~בַּעֲבָדִים~he~
+
+Send rule of shewa: before a compound shewa, preposition takes a short vowel associated with the compound shewa.
+
+Exception: 
+
+t2:~he~אֱלֹהִים~he~|| + ~he~לְ~he~ = ||~he~לֵאלֹהִים~he~
+
+pb:-----------------------------------------------------------------------------------------------------------------------------------
+
+h1:7. Qal Volitives
+h2:7.1 Volitives - 80
+Volities from Latin 'volus' meaning will.
+An action willed by the speaker or writer.
+
+h2:7.2 Cohortative (1st Person) - 80
+
+Two forms (1) Imperfect (2) Imperfect + ~he~אָה~he~. The second one is more common. 
+
+~he~אֶעְבְּרָה בְאַרְצֶךָ~he~ ("Let me pass through your land." - Deut. 2:27)
+
+If it is the first form, it is indistinguishable from the imperfect and must recognised from the context.
+
+The cohortative is translated to express its volitive sense, usually by 'let' or 'may'.
+
+h2:7.3 Imperative (2nd Person) - 81
+
+Direct expression of command to another.
+
+Please see earlier table for the form. It appears as if the suffix of the imperfect form is removed. As two vocal shewas cannot stand side by side, fs and mp have hireq.
+
+Note: 2ms can also occur with an 'ah' ending.
+
+h2:7.4 Jussive (3rd person) - 82
+Expression of will regarding a 3rd party. Usually translated with 'May.'
+
+ts:~he~לִי~he~||~he~יְהוָה~he~||~he~יַעֲשֶֹה~he~||~he~כֹּה~he~|| (Ruth 1:17)
+ts:to me     || the LORD   || may he do  || so       ||
+
+In most cases, Jussive is identical to the imperfect. But jussive is a different verbal form. In some cases, they have a different form. For example,
+
+ts:~he~יִהְיֶה~he~||"he will be" ||Qal Imperfect|| 3ms of || ~he~היה~he~
+ts:~he~יְהִי~he~ ||"let him be" ||Qal Jussive  || 3ms of || ~he~היה~he~
+
+Sometimes, even context might not be able to distinguish the two.
+
+"Let all my enemies turn back and be ashamed" / "All my enemies will turn back and be ashamed" (Ps. 6:11).
+
+h2:7.5 Negative - 83
+
+pb:-----------------------------------------------------------------------------------------------------------------------------------
+h1:8. Particles
+h2:8.1 Existence - 90
+h2:8.2 Definite Direct Marking - 90
+h2:8.3 Waw - 90
+h2:8.4 Hinneh - 91
+h2:8.5 Asher - 92
+h2:8.6 Min - 92
+h2:9.6 Uses of Min - 107
+h2:8.7 Interrogatives - 93
+h2:8.8 Na - 94
+h2:8.9 Directional Heh - 95
+
+h2:9.5 Uses of the Participle - 105
+
+h1:10. Construct Phrases
+h2:10.1 The Construct State - 115
+h2:10.2 The Construct Phrase - 115
+h2:10.3 Formation of the Construct State - 116
+h2:10.4 Irregular Construct Forms - 119
+h2:10.5 The Definiteness of the Construct Phrase - 119
+h2:10.6 Kol - 120
+h2:10.7 Superlatives - 121
+
+h2:11.4 Resumptive Pronouns - 138
+h2:11.5 Possession - 138
+
+h1:12. Qal Narrative and Converted Perfect
+h2:12.1 The Preterite - 145
+h2:12.2 The Qal Narrative - 145
+h2:12.3 The Qal Converted Perfect - 147
+h2:12.4 Word Order and Hebrew Narrative Patterns - 148
+
+
+pb:-----------------------------------------------------------------------------------------------------------------------------------
+
+h2:9.1 Independent Personal Pronouns - 102
+
+~b~Singular~b~
+t2:   3m           || 3f            || 2m              || 2f               || 1c
+t2:~he~הוּא~he~     ||~he~הִיא~he~    ||~he~אַתָּ / אַתָּה~he~ ||~he~אַתְּ~he~        ||~he~אֲנִי / אָנֹכִי~he~
+t2:   he           || she           || you(ms)         || you(fs)          || I
+~b~plural~b~
+t2:~he~הֵם / הֵמָּה~he~||~he~הֵנָּה~he~    ||~he~אַתֶּם~he~      ||~he~אַתֶּן / אַתֵּנָּה~he~||~he~אֲנַחְנוּ~he~
+t2:   they(mp)     || they(fp)      || you(mp)         || you(fp)          || we
+
+Note 1: Used as a subject; not object. It shows emphasis
+Note 2: 3fs in Torah written ~he~הִוא~he~ pronounced ~he~הִיא~he~. Perpetual Qere
+
+h1:11 Suffixed Pronouns
+
+h2:11.1 The suffixes 21.1 Object suffixes on Verbs
+
+Hebrew pronouns are regularly attached to other words as suffixes. Either be objective ~he~לוֹ~he~ (to him) or possessive ~he~דְּבָרוֹ~he~ (his word / thing / promise).
+
+Three types of suffixed pronouns. Aleph is a placeholder
+
+t2:                  || ~b~Type 1~b~   ||~b~Type 2~b~||~b~Type 3~b~||~b~Verbal Suffixes~b~
+t2: 3ms (him/his)    || ~he~וֹ~he~      ||~he~הוֹ~he~  ||~he~אָיו~he~ ||~he~וֹ / הוֹ~he~
+t2: 3fs (she/her)    || ~he~אָהּ~he~     ||~he~הָ~he~   ||~he~אֶהָ~he~  ||~he~אָהּ / הָ~he~
+t2: 2ms (you/your)   || ~he~אְךָ~he~     ||~he~ךָ~he~   ||~he~אֶיךָ~he~ ||~he~ךָ~he~
+t2: 2fs (you/your)   || ~he~אָךְ~he~     ||~he~ךְ~he~   ||~he~אַיִךְ~he~ ||~he~ךְ~he~
+t2: 1cs (me/my)      || ~he~אִי~he~     ||~he~נִי~he~  ||~he~אַי~he~  ||~he~אִי /נִי~he~
+t2: 3mp (them/their) || ~he~אָם / הֶם~he~||~he~הֶם~he~  ||~he~אֵיהֶם~he~||~he~ם / הֶם~he~
+t2: 3fp (them/their) || ~he~אָן / הֶן~he~||~he~הֶן~he~  ||~he~אֵיהֶן~he~||~he~ן / הֶן~he~
+t2: 2mp (you/your)   || ~he~כֶם~he~     ||~he~כֶם~he~  ||~he~אֵיכֶם~he~||~he~כֶם~he~
+t2: 2fp (you/your)   || ~he~כֶן~he~     ||~he~כֶן~he~  ||~he~אֵיכֶן~he~||~he~כֶן~he~
+t2: 1cp (us/our)     || ~he~נוּ~he~     ||~he~נוּ~he~  ||~he~אֵינוּ~he~||~he~נוּ~he~
+
+pb:-----------------------------------------------------------------------------------------------------------------------------------
+
+h2:11.2 Pronominal Suffixes on Prepositions & Particles - 133
+th:~he~לְ~he~  ||(Type 1)  ||~he~כְּ~he~       ||(Type 2)    ||~he~עַל~he~   ||(Type 3)   
+th:~he~לוֹ~he~ ||to him    ||~he~כָּמוֹהוּ~he~   ||like him    ||~he~עָלָיו~he~ ||on him  
+th:~he~לָהּ~he~ ||to her    ||~he~כָּמוֹהָ~he~    ||like her    ||~he~עָלֶיהָ~he~ ||on her
+th:~he~לְךָ~he~ ||to you(ms)||~he~כָּחוֹךָ~he~    ||like you(ms)||~he~עָלֶיךָ~he~ ||on you(ms)
+th:~he~לָךְ~he~ ||to you(fs)||~he~כָּמוֹךְ~he~    ||like you(fs)||~he~עָלַיִךְ~he~ ||on you(fs)
+th:~he~לִי~he~ ||to me     ||~he~כָּמוֹנִי~he~   ||like me     ||~he~עָלַי~he~  ||on me
+th:~he~לָהֶם~he~||to them(m)||~he~כָּהֶם~he~     ||like them(m)||~he~עֲלֵיהֶם~he~||on them(m)
+th:~he~לָהֶן~he~||to them(f)||~he~כּהֶן/כָּהֵנָּה~he~||like them(f)||~he~עֲלֵיהֶן~he~||on them(f)
+th:~he~לָכֶם~he~||to you(mp)||~he~כָּכֶם~he~     ||like you(mp)||~he~עֲלֵיכֶם~he~||on you(mp)
+th:~he~לָכֶן~he~||to you(fp)||~he~כָּכֶן~he~     ||like you(fp)||~he~עֲלֵיכֶן~he~||on you(fp)
+th:~he~לָנוּ~he~||to us     ||~he~כָּמוֹנוּ~he~   ||like us     ||~he~עָלֵינוּ~he~||on us
+
+More explanations on Page 133
+
+h2:11.3 Pronominal Suffixes on Nouns - 134
+
+t2:        || horse       || horses       || mare         || mares
+t2:        || (ms) noun   || (mp) noun    || (fs) noun    || (fp) noun
+t2:his     ||~he~סוּסוֹ~he~ ||~he~סוּסָיו~he~ ||~he~סוּסָתוֹ~he~ ||~he~סוּסוֹתָיו~he~
+t2:her     ||~he~סוּסָהּ~he~ ||~he~סוּסֶיהָ~he~ ||~he~סוּסָתָהּ~he~ ||~he~סוּסוֹתֶיהָ~he~
+t2:your(ms)||~he~סוּסְךָ~he~ ||~he~סוּסֶיךָ~he~ ||~he~סוּסָתְךָ~he~ ||~he~סוּסוֹתֶיךָ~he~
+t2:your(fs)||~he~סוּסֵךְ~he~ ||~he~סוּסַיִךְ~he~ ||~he~סוּסָתֵךְ~he~ ||~he~סוּסוֹתַיִךְ~he~
+t2:my      ||~he~סוּסִי~he~ ||~he~סוּסַי~he~  ||~he~סוּסָתִי~he~ ||~he~סוּסוֹתַי~he~
+t2:their(m)||~he~סוּסָם~he~ ||~he~סוּסֵיהֶם~he~||~he~סוּסָתָם~he~ ||~he~סוּסוֹתֵיהֶם~he~
+t2:their(f)||~he~סוּסָן~he~ ||~he~סוּסֵיהֶן~he~||~he~סוּסָתָן~he~ ||~he~סוּסוֹתֵיהֶן~he~
+t2:your(mp)||~he~סוּסְכֶם~he~||~he~סוּסֵיכֶם~he~||~he~סוּסַתְכֶם~he~||~he~סוּסוֹתֵיכֶם~he~
+t2:your(fp)||~he~סוּסְכֶן~he~||~he~סוּסֵיכֶן~he~||~he~סוּסַתְכֶן~he~||~he~סוּסוֹתֶיכֶן~he~
+t2:our     ||~he~סוּסֵנוּ~he~||~he~סוּסֵינוּ~he~||~he~סוּסָתֵנוּ~he~||~he~סוּסוֹתֵינוּ~he~
+
+pb:-----------------------------------------------------------------------------------------------------------------------------------
+
+h2:Pronomial Suffix
+Pronomial suffix for ~he~ מִנְחָה ~he~ (offering)
+tq: 3ms - ~he~ מִנְחָתוֹ ~he~ || his offering || 3mp - ~he~ מִנְחָתָם ~he~ || their (m) offering
+tq: 3fs - ~he~ מִנְחָתָהּ ~he~ || her offering || 3fp - ~he~ מִנְחָתָן ~he~ || their (f) offering
+tq: 2ms - ~he~ מִנְחָתְךָ ~he~ || your (ms) offering || 2mp - ~he~ מִנְחָתְכֶם ~he~ || your (mp) offering
+tq: 2fs - ~he~ מִנְחָתֵךְ ~he~ || your (fs) offering || 2mp - ~he~ מִנְחָתְכֶן ~he~ || your (fp) offering
+tq: 1cs - ~he~ מִנְחָתִי ~he~ || my offering || 1cp - ~he~ מִנְחָתֵנוּ ~he~ || our offering
+
+h2:21.2 The Perfect with object suffixes
+
+ts:         || He killed     ||She killed     ||I Killed  
+ts:         ||    (3ms)      ||    (3fs)      ||    (1cs)
+ts:no object|| ~he~קָטַל~he~   || ~he~קָטְלָה~he~  || ~he~קָטַלְתִּי~he~
+ts:3ms-him  || ~he~קְטָלוֹ~he~  || ~he~קְטָלַתְהוּ~he~|| ~he~קְטַלְתִּיהוּ~he~
+ts:3fs-her  || ~he~קְטָלָהּ~he~  || ~he~קְטָלַתָה~he~ || ~he~קְטַלְתִּיהָ~he~ 
+ts:2ms-you  || ~he~קְטָלְךָ~he~  || ~he~קְטָלַתְךָ~he~ || ~he~קְטַלְתִּיךָ~he~
+ts:2fs-you  || ~he~קְטָלֵךְ~he~  || ~he~קְטָלַתֶךְ~he~ || ~he~קְטַלְתִּיךְ~he~
+ts:1cs-me   || ~he~קְטָלַנִי~he~ || ~he~קְטָלַתְנִי~he~|| ~he~קְטַלְתִּינִי~he~
+ts:3mp-them || ~he~קְטָלָם~he~  || ~he~קְטָלַתַם~he~ || ~he~קְטַלְתִּים~he~
+ts:3fp-them || ~he~קְטָלָן~he~  || ~he~ַןקְטָלַת~he~ || ~he~קְטַלְתִּין~he~
+ts:2mp-you  || Not attested  || Not attested  || ~he~קְטַתִּיכֶם~he~ 
+ts:2fp-you  || Not attested  || Not attested  || Not attested 
+ts:1cp-us   || ~he~קְטָלָנוּ~he~ || ~he~קְטָלַתְנוּ~he~|| ~he~קְטַלְתִּינוּ~he~
+
+
+Verbal endings of the perfect undego regular changes with the addition of object suffixes.
+
+1. 3fs ~he~-ָה~he~ changes to ~he~-ָת~he~ or ~he~-ַת~he~
+   She killed ~he~קָטְלָה~he~ to She killed you (ms) ~he~קְטָלַתְךָ~he~
+
+2. 2ms ~he~תָּ~he~ changes to ~he~תּ~he~
+   You(ms) killed ~he~קָטַלְתָּ~he~ to You(ms) killed him ~he~קְטַלְתּוֹ~he~
+
+3. 2fs ~he~תְּ~he~ changes to ~he~תִּי~he~
+   You(fs) killed ~he~קָטַלְתְּ~he~ to You(fs) killed him ~he~קְטַלְתִּין~he~
+
+Note: 2fs becomes identical to 1cs. 1cs suffix is more common in the bible. Use the context to decide which one.
+
+4. 2mp ~he~תֶּם~he~ changes to ~he~תּוּ~he~
+   You(mp) killed ~he~קְטַלְתֶּם~he~ to You(mp) killed him ~he~קְטַלְתּוּהוּ~he~
+   
+pb:-----------------------------------------------------------------------------------------------------------------------------------
+
+h2:Suffixes for 21.2 Perfect 21.3 Imperfect 21.4 Volitives 
+
+th: Suffix  || 3ms/2ms          || 3fs           || all other     ||            ||
+th:         || perfect          || perfect       || perfect       || Imperfect  || Volitives
+th:         || ending in        || ending in     || forms         ||            ||
+th:         || stressed         || unstressed    ||               ||            ||
+th:         || consonant        || consonant     ||               ||            ||
+th:3ms-him  || ~he~וֹ / אָהוּ~he~  || ~he~וּ / הוּ~he~|| ~he~ו / הוּ~he~|| ~he~אֶנּוּ~he~|| ~he~אֵהוּ~he~
+th:3fs-her  || ~he~אָהּ~he~       || ~he~אָה~he~    || ~he~הָ~he~     || ~he~אֶנָּה~he~|| ~he~אֶהָ~he~
+th:2ms-you  || ~he~אְךָ~he~       || ~he~ךָ~he~     || ~he~ךָ~he~     || ~he~אֶךָ~he~ || ~he~ךָ~he~
+th:2fs-you  || ~he~אֵךְ~he~       || ~he~אֶךְ~he~    || ~he~ךְ~he~     ||Not attested|| ~he~אֵךְ~he~
+th:1cs-me   || ~he~אַנִי~he~      || ~he~נִי~he~    || ~he~נִי~he~    || ~he~אֶנִּי~he~|| ~he~אֵנִי~he~
+th:3mp-them || ~he~אָם~he~       || ~he~אַם~he~    || ~he~ם~he~     ||Not attested|| ~he~אֵם~he~
+th:3fp-them || ~he~אָן~he~       || ~he~אַן~he~    || ~he~ן~he~     ||Not attested|| ~he~אֵן~he~
+th:2mp-you  || Not attested     || Not attested  || ~he~כֶם~he~    ||Not attested|| ~he~כֶם~he~
+th:2fp-you  || Not attested     || Not attested  || Not attested  ||Not attested|| Not attested
+th:1cp-us   || ~he~אָנוּ~he~      || ~he~נוּ~he~    || ~he~נוּ~he~    || ~he~אֶנוּ~he~|| ~he~אֵנוּ~he~
+
+Note: Volitives typically take the same suffix as the imperfect and often indistinguishable. A second set of suffixes without the -en- infix used for the volitives is given above.
+
+~he~יִשְׁלָחֶנּוּ~he~ could be either imperfect ("he will send him") or jussive ("let him send him")
+~he~יִשְׁלָחֵהוּ~he~ is jussive ("let him send him")
+~he~יִשְׁלַח~he~ he will send
+
+h2:21.4 Suffixes for Imperatives 
+
+Imperatives are similar, though the details change due to their shorter length
+
+~b~o-class ms~b~
+
+t2:~he~קְטֹל~he~   || (you) kill
+t2:~he~קָטְלֵם~he~  || (you) kill them (mp)
+
+fs and mp forms are unchanged before an object suffix
+
+fp does not exist with object suffixes. Replaced by mp imperative form
+
+~b~e-class~b~ sere reduces to shewa
+
+t2:~he~תֵּן~he~   || (you) give
+t2:~he~תְּנֶהָ~he~  || (you) give it (fs)
+
+~b~a-class~b~ patah lengthens to qames
+
+t2:~he~שְׁלַח~he~   || (you) send
+t2:~he~שְׁלָחֵנִי~he~ || (you) send me
+
+
+
+pb:-----------------------------------------------------------------------------------------------------------------------------------
+
+h2:21.5 Infinitives with object suffixes
+
+t2:~he~שְׁמֹעַ~he~   || to hear
+t2:~he~שָׁמְעֲךָ~he~ || his hearing (note the qames hatuf) 
+
+Such forms will often be attached to a preposition to create a temporal phrase.
+
+t2:~he~בְּשָׁמְאוֹ~he~ || when he heard (lit.: in his hearing)
+
+h2:Wayyiqtol - Qal vs. Piel
+
+th:      || Qal Wayyiqtol || Piel Wayyiqtol
+th:3ms  ||~he~וַיִּקְטֹל~he~ ||~he~וַיְקַטֵּל~he~
+th:3fs  ||~he~וַתִּקְטֹל~he~ ||~he~וַתְּקַטֵּל~he~
+th:2ms  ||~he~וַתִּקְטֹל~he~ ||~he~וַתְּקַטֵּל~he~
+th:2fs  ||~he~וַתִּקְטְלִי~he~ ||~he~וַתְּקַטְלִי~he~
+th:1cs  ||~he~וָאֶקְטֹל~he~ ||~he~וָאֲקַטֵּל~he~
+th:3mp  ||~he~וַיִּקְטְלוּ~he~ ||~he~וַיְקַטְלוּ~he~
+th:3fp  ||~he~וַתִּקְטֹלְנָה~he~ ||~he~וַתְּקַטֵּלְנָה~he~
+th:2mp  ||~he~וַתִּקְטְלוּ~he~ ||~he~וַתְּקַטְלוּ~he~
+th:2fp  ||~he~וַתִּקְטֹלְנָה~he~ ||~he~וַתְּקַטֵּלְנָה~he~
+th:1cp  ||~he~וַנִּקְטֹל~he~ ||~he~וַנְּקַטֵּל~he~
+
+pb:-----------------------------------------------------------------------------------------------------------------------------------
+
+h2:3.2/3.6 Qal Perfect - Exceptions, Weak consonants & Stative Verbs
+to:        || Perfect        || Perfect        || Perfect         ||  Perfect        || Imperfect    || Imperfect      || Imperfect 
+to:        || (cut)          || (give)         ||  (to be)        || (to be dry)     || (will give)  || (will be)      || (will go)
+to: 3ms    || ~he~ כָּרַת ~he~  || ~he~ נָתַן ~he~  || ~he~ הָיָה ~he~   || ~he~ יָבֵשׁ ~he~   || ~he~יִתֵּן~he~  || ~he~יִהְיֶה~he~   || ~he~יֵלֵךְ~he~ 
+to: 3fs    || ~he~ כָּרְתָה ~he~ || ~he~ נָתְנָה ~he~ || ~he~ הָיְתָה ~he~  || ~he~ יָבְשָׁה ~he~  || ~he~תִּתֵּן~he~  || ~he~תִּהְיֶה~he~   || ~he~תֵּלֵךְ~he~ 
+to: 2ms    || ~he~ כָּרַתָּ ~he~  || ~he~ נַתַתָּ ~he~  || ~he~ הָיִיתָ ~he~  || ~he~ יָבַשְׁתָּ ~he~  || 3fs          || 3fs            || 3fs 
+to: stress || resh           || taw            || yod             || bet             ||              ||                ||
+to: 2fs    || ~he~ כָּרַתְּ ~he~  || ~he~ נָתַתְּ ~he~  || ~he~ הָיִית ~he~  || ~he~ יָבַשׁתְּ ~he~  || ~he~תִּתְנִי~he~ || ~he~תּהְיִי~he~   || ~he~תֵּלְכִי~he~ 
+to: 1cs    || ~he~ כָּרַתִּי ~he~ || ~he~ נָתָתִּי ~he~ || ~he~הָייתִי ~he~  || ~he~ יָבַשְׁתְּי ~he~ || ~he~אֶתֵּן~he~  || ~he~אֶהְיֶה~he~   || ~he~אֵלֵךְ~he~  
+to: stress || resh           || taw            || yod             || bet             ||              ||                || 
+to: 3mp    ||                ||                ||                 ||                 || ~he~יִתְנוּ~he~ || ~he~יִהְיוּ~he~   || ~he~יֵלְכוּ~he~ 
+to: 3fp    ||                ||                ||                 ||                 || ~he~תִּתֵּנָה~he~ || ~he~תִּהְיֶינָה~he~ || ~he~תֵּלַכְנָה~he~ 
+to: 3cp    || ~he~ כָּרְתוּ ~he~ || ~he~ נָתְנוּ ~he~ || ~he~ הָיוּ ~he~   || ~he~ יָבְשׁוּ ~he~  ||              || stress (ye)    || (lamed)
+to: 2mp    || ~he~ כְּרַתֶּם ~he~ || ~he~ נְתַתֶּם ~he~ || ~he~ הֱיִיתֶם ~he~ || ~he~ יְבַשְׁתֶּם~he~  || ~he~תִּתְנוּ~he~ || ~he~תִּהְיוּ~he~   || ~he~תֵּלְכוּ~he~ 
+to: 2fp    || ~he~ כְּרַתֶּן ~he~ || ~he~ נְתַתֶּן ~he~ || ~he~ הֱיִיתֶן ~he~ || ~he~ יְבַשְׁתֶּן~he~  || 3fp          || 3fp            || 3fp 
+to: 1cp    || ~he~כָּרַתְנוּ ~he~ || ~he~ נָתַנּוּ ~he~ || ~he~ הָיִינוּ ~he~ || ~he~ יָבַשְׁנוּ ~he~ || ~he~נִתֵּן~he~  || ~he~נִהְיֶה~he~   || ~he~נֵלֵךְ~he~ 
+to: stress || resh           || taw            || yod             || bet             ||              ||                ||   
+
+~b~Stative verbs (eg. yavesh)~b~
+State of being, essentially functioning as adjectives
+Stative verbs mostly have a sere instead of patah in Qal Perfect theme vowel in 3ms (several variations occur) - Theme vowel is the second vowel
+~b~Assimilation of Nun ~b~ When no vowel intervenes, nun assimilated to a following consonant giving dagesh forte
+~b~Gutterals & Compound Shewa~b~ Perfect ~he~עָמַד~he~ (he stood) Imperfect ~he~יַעֲמֹד~he~  Not only guuterals have a strong preference for a class vowel, it often influences the vowel that precedes it.
+~he~הָלַךְ~he~ (go) loses its first radical 'heh' in Imperfect
+
+
+pb:-----------------------------------------------------------------------------------------------------------------------------------
+h1:Niphal / Piel / Pual / Hiphil / Hophal / Hithpael
+h2:19.2-3/14.2-3/15.2-3/16.2-3/17.2-3 Perfect Imperfect
+
+ts:            ||   3m         || 3f            || 3c           || 2m            || 2f            || 1c
+ts: Qal Pf Si  ||~he~קָטַל ~he~  ||~he~קָטְלָה ~he~  ||              ||~he~קָטַלְתָּ ~he~  ||~he~קָטַלְתְּ ~he~  ||~he~קָטַלְתִּי ~he~
+ts: Qal Pf Pl  ||              ||               ||~he~קָטְלוּ ~he~ ||~he~קְטַלְתֶּם ~he~ ||~he~קְטַלְתֶּן ~he~ ||~he~קָטַלְנוׁ ~he~
+ts:Qal Impf Si ||~he~יִקְטֹל  ~he~||~he~תִּקְטֹל ~he~  ||              || as 3fs        ||~he~תִּקְטְלִי  ~he~||~he~אֶקְטֹל ~he~
+ts:Qal Impf Pl ||~he~יִקְטְלוּ ~he~||~he~תִּקְטֹלְנָה ~he~||              ||~he~תִּקְטְלוּ ~he~ || as 3fp        ||~he~נִקְטֹל  ~he~
+ts:Niph Pf Si  ||~he~נִקְטַל~he~  ||~he~נִקְטְלָה~he~  ||              ||~he~נִקְטַלְתָּ~he~  ||~he~נִקְטַלְתְּ~he~  ||~he~נִקְטַלְתִּי~he~
+ts:Niph Pf Pl  ||              ||               ||~he~נִקְטְלוּ~he~ ||~he~נִקְטַלְתֶּם~he~ ||~he~נִקְטַלְתֶּן~he~ ||~he~נִקְטַלְנוּ~he~
+ts:Nip Impf Si ||~he~יִקָּטֵל~he~  ||~he~תִּקָּטֵל~he~   ||              || as 3fs        ||~he~תִּקָּטְלִי~he~  ||~he~אֶקָּטֵל~he~
+ts:Nip Impf Pl ||~he~יִקָּטְלוּ~he~ ||~he~תִּקָּטַלְנָה~he~ ||              ||~he~תִּקְטְלוּ ~he~ || as 3fp        ||~he~נִקָּטֵל~he~
+ts:Piel Pf Si  ||~he~קִטֵּל~he~   ||~he~קִטְּלָה~he~   ||              ||~he~קִטַּלְתָּ~he~   ||~he~קִטַּלְתְּ~he~   ||~he~קִטַּלְתִּי~he~
+ts:Piel Pf Pl  ||              ||               ||~he~קִטְּלוּ~he~  ||~he~קִטַּלְתֶּם~he~  ||~he~קִטַּלְתֶּן~he~  ||~he~קִטַּלְנוּ~he~
+ts:Piel Impf S ||~he~יְקַטֵּל~he~  ||~he~תְּקַטֵּל~he~   ||              || as 3fs        ||~he~תְּקַטְּלִי~he~  ||~he~אֲקַטֵּל~he~
+ts:Piel Impf P ||~he~יְקַטְּלוּ~he~ ||~he~תְּקַטֵּלְנָה~he~ ||              ||~he~תְּקַטְּלוּ~he~  || as 3fp        ||~he~נְקַטֵּל~he~
+ts:Pual Pf Si  ||~he~קֻטַּל~he~   ||~he~קֻטְּלָה~he~   ||              ||~he~קֻטַּלְתָּ~he~   ||~he~קֻטַּלְתְּ~he~   ||~he~קֻטַּלְתִּי~he~
+ts:Pual Pf Pl  ||              ||               ||~he~קֻטְּלוּ~he~  ||~he~קֻטַּלְתֶּם~he~  ||~he~קֻטַּלְתֶּן~he~  ||~he~קֻטַּלְנוּ~he~
+ts:Pual Impf S ||~he~יְקֻטַּל~he~  ||~he~תְּקֻטַּל~he~   ||              || as 3fs        ||~he~תְּקֻטְּלִי~he~  ||~he~אֲקֻטַּל~he~
+ts:Pual Impf P ||~he~יְקֻטְּלוּ~he~ ||~he~תְּקֻטַּלְנָה~he~ ||              ||~he~תְּקֻטְּלוּ~he~  || as 3fp        ||~he~נְקֻטַּל~he~
+ts:Hiph Pf Si  ||~he~הִקְטִיל~he~ ||~he~הִקְטִילָה~he~ ||              ||~he~הִקְטַלְתָּ~he~  ||~he~הִקְטַלְתְּ~he~  ||~he~הִקְטַלְתִּי~he~
+ts:Hiph Pf Pl  ||              ||               ||~he~הִקְטִילוּ~he~||~he~הִקְטַלְתֶּם~he~ ||~he~הִקְטַלְתֶּן~he~ ||~he~הִקְטַלְנוּ~he~
+ts:Hiph Impf S ||~he~יַקְטִיל~he~ ||~he~תַּקְטִיל~he~  ||              || as 3fs        ||~he~תַּקְטִילִי~he~ ||~he~אַקְטִיל~he~
+ts:Hiph Impf P ||~he~יַקְטִילוּ~he~||~he~תַּקְטֵלְנָה~he~ ||              ||~he~תַּקְטִילוּ~he~ || as 3fp        ||~he~נַקְטִיל~he~
+ts:Hop PS U ty ||~he~הֻקְטַל~he~  ||~he~הֻקְטְלָה~he~  ||              ||~he~הֻקְטַלְתָּ~he~  ||~he~חֻקְטַלְתְּ~he~  ||~he~הֻקְטַלְתִּי~he~
+ts:Hop PS O ty ||~he~הָקְטַל~he~  ||~he~הָקְטְלָה~he~  ||              ||~he~הָקְטַלְתָּ~he~  ||~he~הָקְטַלְתְּ~he~  ||~he~הָקְטַלְתִּי~he~
+ts:Hop PP U ty ||              ||               ||~he~הֻקְטְלוּ~he~ ||~he~הֻקְטַלְתֶּם~he~ ||~he~הֻקְטַלְתֶּן~he~ ||~he~הֻקְטַלְנוּ~he~
+ts:Hop IS U ty ||~he~יֻקְטַל~he~  ||~he~תֻּקְטַל~he~   ||              || as 3fs        ||~he~תֻּקְטְלִי~he~  ||~he~אֻקְטַל~he~
+ts:Hop IP U ty ||~he~יֻקְטְלוּ~he~ ||~he~תֻּקְטַלְנָה~he~ ||              ||~he~תֻּקְטְלוּ~he~  || as 3fp        ||~he~נֻקְטַל~he~
+
+O-type is provided for Hophal Perfect Singular. Same applies for Hophal Perfect Plural, Hophal Imperfect Singular and Plural
+
+pb:--------------------------------------------------------------------------------------------------------------------------
+
+h2:20.2-3 Perfect Imperfect
+
+ts:            ||   3m         || 3f            || 3c           || 2m            || 2f            || 1c
+ts:Hith Pf Si  ||~he~הִתְקַטֵּל~he~ ||~he~הִתְקַטְּלָה~he~ ||              ||~he~הִתְקַטַּלְתָּ~he~ ||~he~הִתְקַטַּלְתְּ~he~ ||~he~הִתְקַטַּלְתִּי~he~
+ts:Hith Pf Pl  ||              ||               ||~he~הִתְקַטְּלוּ~he~||~he~הִתְקַטַּלְתֶּם~he~||~he~הִתְקַטַּלְתֶּן~he~||~he~הִתְקַטַּלְנוּ~he~
+ts:Hith Impf S ||~he~יִתְקַטֵּל~he~ ||~he~תִּתְקַטֵּל~he~  ||              || as 3fs        ||~he~תִּתְקַטְּלִי~he~ ||~he~אֶתְקַטֵּל~he~
+ts:Hith Impf P ||~he~יִתְקַטְּלוּ~he~||~he~תִּתְקַטֵּלְנָה~he~||              ||~he~תִּתְקַטְּלוּ~he~ || as 3fp        ||~he~נִתְקַטֵּל~he~
+
+h2:19.4/14.5/16.5/20.4 Imperative
+
+th:           || ms           || fs            || mp           || fp            ||
+th: Qal Impera||~he~קְטֹל ~he~  ||~he~קִטְלִי ~he~  ||~he~קִטְלוּ ~he~ ||~he~קְטֹלְנָה ~he~ ||
+th:Niph Impera||~he~הִקָּטֵל~he~  ||~he~הִקָּטְלִי~he~  ||~he~הִקָּטְלוּ~he~ ||~he~הִקָּטַלְנָה~he~ ||
+th:Piel Impera||~he~קַטֵּל~he~   ||~he~קַטְּלִי~he~   ||~he~קַטְּלוּ~he~  ||~he~קַטֵּלְנָה~he~  ||
+th:Hiph Impera||~he~הַקְטֵל~he~  ||~he~הַקְטִילִי~he~ ||~he~הַקְטִילוּ~he~||~he~הַקְטֵלְנָה~he~ ||
+th:Hiph Jussiv||~he~יַקְטֵל~he~  ||~he~תַּקְטִילִי~he~ ||~he~יַקְטִילוּ~he~||~he~תַּקְטֵלְנָה~he~ ||
+th:Hipt Impera||~he~הִתְקַטֵּל~he~ ||~he~הִתְקַטְּלִי~he~ ||~he~הִתְקַטְּלוּ~he~||~he~הִתְקַטֵּלְנָה~he~ ||
+
+Niphal Perfect: he/she/... was/were killed
+Niphal Imperfect: he/she/... will be killed
+Niphal Imperative: you(ms/fs/mp/fp) be killed
+
+h2:19.5/14.6/15.5/16.6/17.4/20.5 Participle
+
+th:            || ms           || fs            || mp            || fp             || alt. fs
+th: Qal Active ||~he~קֹטֵל~he~   ||~he~קֹטֶלֶת~he~   ||~he~קֹטְלִים~he~  ||~he~קֹטְלוֹת~he~   ||~he~קֹטְלָה~he~
+th: Qal Passive||~he~קָטוּל~he~  ||~he~קְטוּלָה~he~  ||~he~קִטוּלִים~he~ ||~he~קְטוּלוֹת~he~  ||
+th: Niphal     ||~he~נִקְטָל~he~  ||~he~נִקְטֶלֶת~he~  ||~he~נִקְטָלִים~he~ ||~he~נִקְטָלוֹת~he~  ||~he~נִקְטָלָה~he~ 
+th: Piel       ||~he~מְקַטֵּל~he~  ||~he~מְקַטֶּלֶת~he~  ||~he~מְקַטְּלִים~he~ ||~he~מְקַטְּלוֹת~he~  ||~he~מְקַטְּלָה~he~ 
+th: Pual       ||~he~מְקֻטַּל~he~  ||~he~מְקֻטֶּלֶת~he~  ||~he~מְקֻטְּלִים~he~ ||~he~מְקֻטְּלוֹת~he~  ||~he~מְקֻטְּלָה~he~ 
+th: Hiphil     ||~he~מַקְטִיל~he~ ||~he~מַקְטֶלֶת~he~  ||~he~מַקְטִילִים~he~||~he~מַקְטִ'לוֹת~he~ ||
+th: Hophal u ty||~he~מֻקְטָל~he~  ||~he~מֻקְטֶלֶת~he~  ||~he~מֻקְטָלִים~he~ ||~he~מֻקְטָלוֹת~he~  ||
+th: Hophal o ty||~he~מָקְטָל~he~  ||~he~מָקְטֶלֶת~he~  ||~he~מָקְטָלִים~he~ ||~he~מָקְטָלוֹת~he~  ||
+th: Hithpael   ||~he~מִתְקַטֵּל~he~ ||~he~מִתְקַטֶּלֶת~he~ ||~he~מִתְקַטְּלִים~he~||~he~מִתְקַטְּלוֹת~he~ ||~he~מִתְקַטְּלָה~he~
+
+pb:-----------------------------------------------------------------------------------------------------------------------------------
+
+h2:Characteristics
+Niphal Perfect: Starts with ~he~נִ~he~ 
+Niphal Imperfect: Dagesh in ~he~יִקָּטֵל~he~
+Piel Perfect: Note hireq and dagesh ~he~קִטֵּל~he~
+Piel Imperfect: Note dagesh ~he~יְקַטֵּל~he~
+Pual Perfect: Note qibbus and dagesh ~he~קֻטַּל~he~
+Pual Imperfect: Note qibbus and dagesh ~he~יְקֻטַּל~he~
+Hiphil Perfect: Note heh + hireq + shewa ~he~הִקְטִיל~he~
+Hiphil Imperfect: Note patah + shewa ~he~יַקְטִילוּ~he~
+
+~b~Qal Active Participle ~b~
+
+A participle is a form that has elements of both a verb and a noun / adjective
+
+Translation: ~b~Singular:~b~ killing / one who kills. ~b~Plural:~b~ killing / ones who kill
+
+Note 1: The holem vowel in the first syllable (strong indicator of Qal Active Participle)
+Note 2: Ending similar to noun / adjective paradigm
+Note 3: Matres lectiones alternative spelling with a holem waw instead of holem (first syllable)
+
+~b~Qal Passive Participle ~b~
+Translation: ~b~Singular:~b~ one being killed. ~b~Plural:~b~ ones being killed
+
+Note 1: The theme vowel is shureq (strong indicator of Qal Passive Participle)
+Note 2: Ending similar to noun / adjective paradigm
+Note 3: propretonic vowel reduction to shewa
+Note 4: May be written with shureq (~he~ קָטֻל ~he~)
+
+~b~Qal Passive Participle~b~ 
+Focus: Represents a completed passive state or a condition resulting from an action.
+Nuance: It functions almost like a pure adjective describing the object's current status.
+
+Example: "slain / killed" (describing someone who is already dead/slain as a result of an action)
+
+~b~Niphal Participle~b~
+1. Continuous / Ongoing Passive: Focuses on the process of the passive event ("being killed / being guarded").
+2. Reflexive / Reciprocal: Actions done to oneself or between parties (e.g.,"fighting/waging war" rather than "being fought").
+Gerundive / Potentiality ("-able"): Frequently denotes quality or capability—what can or ought to be done: Not just "feared," but "awesome / worthy of fear."
+
+pb:-------------------------------------------------------------------------------------------------------------------------
+h2:13.1 Qal Infinitive Absolute and 13.2 Qal Infinitive Construct
+
+The infinitive forms do not inflect for person, gender or number.
+
+~b~Infinite Absolute:~b~ ~he~קָטוֹל / קָטֹל~he~ meaning "to kill" or "killing"
+
+~b~Infinitive Construct:~b~ ~he~קְטֹל~he~ This is identical to Qal Imperative ms. 
+~b~Note:~b~ Context indicates whether it is an imperative or infinitive construct
+
+~b~With Pronominal suffixes ~b~ my killing / your killing / his killing etc.
+th: 3ms || ~he~קָטְלוֹ~he~ ||qotlo || 3mp || ~he~קָטְלָם~he~ ||qotlam
+th: 3fs || ~he~קָטְלָהּ~he~ ||qotlah|| 3fp || ~he~קָטְלָן~he~ ||qotlah
+th: 2ms || ~he~קְטָלְךָ~he~ ||qtolka|| 2mp || ~he~קְטָלְכֶם~he~||qtolkem
+th: 2fs || ~he~קָטְלֵךְ~he~ ||qotlek|| 2fp || ~he~קָטְלְכֶן~he~||qotl-ken
+th: 1cs || ~he~קָטְלִי~he~ ||qotli || 1cp || ~he~קָטְלֵנוּ~he~||qotlenu
+
+
+h2:19.6 Niphal Infinities
+~b~Qal Infinitive:~b~ to kill / killing. ~b~Niphal Infinitive:~b~ to be killed / being killed 
+
+The Niphal infinitive absolute can take two forms: ~he~נִקְטֹל / הִקָּטֹל~he~
+
+Niphal infinitive construct: ~he~הִקָּטֵל~he~
+
+pb:-----------------------------------------------------------------------------------------------------------------------------------
+
+h1:16 Hiphil
+h2:Hiphil 16.2 Perfect 16.3 Imperfect 16.5 Volitives
+ts:     || ~b~Qal~b~          ||~b~Hiphil~b~     ||~b~Qal ~b~         ||~b~Hiphil ~b~ ||~b~Qal ~b~      ||~b~Hiphil ~b~ 
+ts:     || ~b~ Perf~b~        ||~b~ Perf~b~      ||~b~Imperf~b~       ||~b~ Imperf~b~ ||~b~Imprtv~b~    ||~b~Imprtv~b~ 
+ts:     ||                    ||                 ||                   ||              ||                ||~b~Jussiv~b~  
+ts: 3ms || ~he~ קָטַל ~he~      ||~he~הִקְטִיל~he~    || ~he~  יִקְטֹל  ~he~  ||~he~יַקְטִיל~he~ ||                ||~he~יַקְטֵל~he~
+ts: 3fs || ~he~ קָטְלָה ~he~     ||~he~הִקְטִילָה~he~   || ~he~   תִּקְטֹל ~he~  ||~he~תַּקְטִיל~he~ ||                ||~he~תַּקְטִילִי~he~
+ts: 2ms || ~he~ קָטַלְתָּ ~he~     ||~he~הִקְטַלְתָּ~he~    ||      as 3fs       ||      as 3fs  || ~he~   קְטֹל ~he~||~he~הַקְטֵל~he~ 
+ts: 2fs || ~he~ קָטַלְתְּ ~he~     ||~he~הִקְטַלְתְּ~he~    || ~he~  תִּקְטְלִי  ~he~ ||~he~תַּקְטִילִי~he~|| ~he~ קִטְלִי ~he~ ||~he~הַקְטִילִי~he~
+ts: 1cs || ~he~ קָטַלְתִּי ~he~    ||~he~הִקְטַלְתִּי~he~   || ~he~ אֶקְטֹל ~he~    ||~he~אַקְטִיל~he~ ||                ||
+ts: 3cp || ~he~קָטְלוּ ~he~      ||~he~הּקְטִילוּ~he~   ||                   ||              ||                ||
+ts: 3mp ||                    ||                 || ~he~  יִקְטְלוּ ~he~  ||~he~יַקְטִילוּ~he~||                ||~he~יַקְטִילוּ~he~
+ts: 3fp ||                    ||                 || ~he~  תִּקְטֹלְנָה ~he~ ||~he~תַּקְטֵלְנָה~he~||                ||~he~תַּקְטֵלְנָה~he~
+ts: 2mp || ~he~ קְטַלְתֶּם ~he~    ||~he~הִקְטַלְתֶּם~he~   || ~he~   תִּקְטְלוּ ~he~ ||~he~תַּקְטִילוּ~he~|| ~he~  קִטְלוּ ~he~||~he~הַקְטִילוּ~he~
+ts: 2fp || ~he~ קְטַלְתֶּן ~he~    ||~he~הִקְטַלְתֶּן~he~   ||      as 3fp       ||      as 3fp  || ~he~ קְטֹלְנָה ~he~||~he~הַקְטֵלְנָה~he~
+ts: 1cp || ~he~ קָטַלְנוׁ ~he~    ||~he~הִקְטַלְנוּ~he~   || ~he~  נִקְטֹל  ~he~  ||~he~נַקְטִיל~he~ ||                ||
+
+~b~Hiphil Perfect:~b~ he/she/you/... caused to kill
+~b~Hiphil Imperfect:~b~ he/she/you/... will cause to kill
+~b~Hiphil Imperative:~b~ you (ms/fs/mp/fp) cause to kill
+~b~Hiphil Jussive:~b~ may he/she/they cause to kill
+
+pb:-----------------------------------------------------------------------------------------------------------------------------------
+
+
+h1:A. Words
+h2:Aleph
+t2:  ~he~ אָדָם ~he~ || man, mankind, Adam 
+t2:  ~he~ אֶל  ~he~ || to, towards
+t2:  ~he~ אֵל  ~he~ || god; God
+t2:  ~he~ אִם  ~he~ || if
+t2:  ~he~ אֶרֶץ ~he~ || earth, ground; land; country (stress aleph)
+t2:  ~he~   אָדוֹן  ~he~ || lord, master; the Lord
+t2:  ~he~  אוֹ ~he~ || or
+t2:  ~he~    אָמֵן ~he~ || surely
+t2:  ~he~   אֵת  ~he~ || untranslatable particle 
+t2:  ~he~  אֵשׁ ~he~ || fire
+t2:  ~he~ אָבַד ~he~ || to die, perish; become lost; go astray
+t2:  ~he~   אָהַב  ~he~ || to love
+t2:  ~he~   אָכַל  ~he~ || to eat, feed
+t2:  ~he~    אָמַר ~he~ || to say
+t2:  ~he~  אֹיֵב  ~he~ || enemy
+t2:  ~he~  אַמָּה  ~he~ || forearm, cubit
+t2:  ~he~   אֲרוֹן ~he~ || ark, money chest
+t2:  ~he~  אָב   ~he~ || (masc.) father (pl.: ~he~    אָבוֹת ~he~ )
+t2:  ~he~   אָח  ~he~ || brother (pl.: ~he~   אַחִים  ~he~ )
+t2:  ~he~    אִישׁ ~he~ || man, husband; person (pl.: ~he~   אֲנָשִׁים  ~he~ )
+t2:  ~he~   אִשָֹּה  ~he~ || woman, wife (pl.: ~he~   נָשִׁים  ~he~ )
+t2:  ~he~   אֲשֶׁר  ~he~ || the relative pronoun (who, whom, which, that, where)
+t2:  ~he~ אֶבֶן ~he~ || stone
+t2:  ~he~ אֹהֶל ~he~ || tent
+t2:  ~he~ אַחַר / אַחֲרֵי ~he~ || (prep. or adv.) after, behind
+t2:  ~he~ אֵי / אַיֵּה ~he~ || where?
+t2:  ~he~ אֵיךְ / אֵיכָה ~he~ || how? or how!
+t2:  ~he~ אֵין ~he~ || there is not / there are not (particle of non existence)
+t2:  ~he~ אֶל ~he~ || (prep.) to, toward
+
+pb:-----------------------------------------------------------------------------------------------------------------------------------
+
+t2:  ~he~ אַת / אֶת ~he~ || definite direct object marker
+t2:  ~he~ אַת / אֶת ~he~ || (prep.) with
+t2:  ~he~ אָחוֹת ~he~ || sister
+t2:  ~he~ אָז ~he~ || then, at that time
+t2:  ~he~ אַיִל ~he~ || ram; ruler, mighty one
+t2:  ~he~ אַךְ ~he~ || (adv.) surely; only; however, but
+t2:  ~he~ אֵם ~he~ || mother
+t2:  ~he~ אַף ~he~ || (conj.) also, even
+
+h2:bet
+t2:  ~he~   בָּטַח  ~he~ || to trust; have confidence
+t2:  ~he~    בְּ ~he~ || (prep.) in, with, by
+t2:  ~he~    בַּיִת ~he~ || (masc.) house (pl.: ~he~  בָּֽתִּים   ~he~ )
+t2:  ~he~   בֵּן  ~he~ || son (pl.: ~he~  בָּנִים   ~he~ )
+t2:  ~he~   בַּת  ~he~ || daughter (pl.: ~he~   בָּנוֹת  ~he~ )
+t2:  ~he~ בֵּין ~he~ || (prep.) between
+t2:  ~he~ בְּתוֹךְ ~he~ || (prep.) in the middle of, in the midst of  (see ~he~ תָּוֶךְ ~he~)
+t2:  ~he~ בְּהֵמָה ~he~ || cattle, domestic animals; beasts
+t2:  ~he~ בָּמָה ~he~ || hill, high place
+t2:  ~he~ בַּעַד ~he~ || behind; through, out of; round about; for the benefit of
+t2:  ~he~ בָּשָֹר ~he~ || skin, flesh, meat
+t2:  ~he~ בְּכוֹר ~he~ || firstborn
+t2:  ~he~ בָּקָר ~he~ || herd, cattle
+t2:  ~he~ בֹּקֶר ~he~ || morning, tomorrow
+
+h2:gimmel
+t2:  ~he~  גַּם ~he~ || also, even; as well as
+t2:  ~he~    גּוֹי ~he~ || people, nation
+t2:  ~he~    גָּדַל ~he~ || to grow up, become strong, have courage
+t2:  ~he~   גָּאַל  ~he~ || to redeem, reclaim
+t2:  ~he~ גְּבוּל ~he~ || boundary, territory
+
+pb:-----------------------------------------------------------------------------------------------------------------------------------
+
+h2:dalet
+t2:  ~he~ דָּבָר ~he~ || word; thing, affair, matter
+t2:  ~he~  דָּם ~he~ || blood
+t2:  ~he~ דֹר ~he~ || generation, lifetime
+
+h2:heh
+t2:  ~he~  הַר ~he~ || hill, hill country, mountain
+t2:  ~he~  הַי ~he~ || living, alive
+t2:  ~he~   הַרְבֵּה  ~he~ || much, many
+t2:  ~he~  הָלַךְ  ~he~ || to go, walk
+t2:  ~he~ הִנֵּה ~he~ || behold (particle of immediacy - often untranslated)
+
+h2:waw
+t2:  ~he~   וּ / וְ  ~he~ || and; but
+
+h2:zayin
+t2:  ~he~   זָקֵן  ~he~ || old
+t2:  ~he~    זָכַר ~he~ || to remember, call to mind
+t2:  ~he~   זָהָב ~he~ || gold
+t2:  ~he~    זָבַח ~he~ || (verb) to slaughter, sacrifice
+t2:  ~he~   זֶבַח  ~he~ || (noun) sacrifice
+
+h2:het
+t2:  ~he~   חָזָק  ~he~ || firm, hard; strong, powerful
+t2:  ~he~    חָזַק ~he~ || to be strong, become strong, have courage
+t2:  ~he~  חַיִל  ~he~ || power, strength
+t2:  ~he~   חָשַׁב  ~he~ || to think, assume, plan
+t2:  ~he~ חֶרֶב ~he~ || sword
+t2:  ~he~ חוֹמָה ~he~ || wall
+t2:  ~he~ חוּץ ~he~ || outside
+t2:  ~he~ חָצֵר ~he~ || court, enclosure (of a building); unwalled village
+t2:  ~he~ חֵמָה ~he~ || heat, rage, wrath, poison
+
+h2:tet
+t2:  ~he~    טוֹב ~he~ || good
+
+pb:-----------------------------------------------------------------------------------------------------------------------------------
+
+h2:yod
+t2:  ~he~    יוֹמָם ~he~ || daily, by day
+t2:  ~he~    יוֹם ~he~ || day, daylight (pl.: ~he~   יָמִים  ~he~ )
+t2:  ~he~  יָם ~he~ || sea, lake (pl.: ~he~  יָמִּים   ~he~ )
+t2:  ~he~ יָד ~he~ || hand, forearm
+t2:  ~he~ יֵשׁ ~he~ || there is / are (particle of existence)
+t2:  ~he~ יַיִן ~he~ || wine
+t2:  ~he~ יָמִין ~he~ || right side, right hand, south
+t2:  ~he~  יֹשֵׁב  ~he~ || inhabitant, one who dwells
+
+h2:kaph
+t2:  ~he~    כֹּה ~he~ || here; now; thus
+t2:  ~he~    כְּלִי ~he~ || vessel; instrument; weapon
+t2:  ~he~    כֵּן ~he~ || thus, so; then, afterwards
+t2:  ~he~    כָּרַת ~he~ || to cut; cut off, exterminate
+t2:  ~he~   כָּבוֹד ~he~ || glory, splendor, reputation
+t2:  ~he~    כָּבֵד ~he~ || to be heavy, weigh heavily upon; be honored
+t2:  ~he~   כָּבֵד ~he~ || (adj.) heavy, thick, oppressing
+t2:  ~he~   כְּ  ~he~ || (prep.) like, as, according to
+t2:  ~he~ כֶּסֶף ~he~ || silver, money
+t2:  ~he~ כִּי ~he~ || that, since, because, for, although, surely
+t2:  ~he~ כִּי אִם ~he~ || but, surely; except, unless, only
+t2:  ~he~ כָּנָף ~he~ || wing, skirt, edge
+t2:  ~he~ כַּף ~he~ || palm, sole
+
+pb:-----------------------------------------------------------------------------------------------------------------------------------
+
+h2:lamed
+t2:  ~he~    לָקַח ~he~ || to take, seize, grasp
+t2:  ~he~  לֹא ~he~ || no, not
+t2:  ~he~ לָכֵן ~he~ || therefore
+t2:  ~he~ לֵב / לֵבָב ~he~ || heart, mind, will
+t2:  ~he~   לָבַשׁ  ~he~ || to put on, clothe
+t2:  ~he~    לְבוּשׁ ~he~ || garment
+t2:  ~he~    לָכַד ~he~ || to catch, overthrow
+t2:  ~he~  לְ   ~he~ || (prep.) to, for
+t2:  ~he~   לֶחֶם  ~he~ || bread, food
+t2:  ~he~ לְמַעַן ~he~ || (prep.) on account of, for the sake of
+t2:  ~he~ לִפְנֵי ~he~ || (prep.) before, in front of
+t2:  ~he~ לַיְלָה ~he~ || night
+t2:  ~he~ לָמָה / לָמָּה ~he~ || why?
+t2:  ~he~ לְבַד ~he~ || except, apart from, beside
+t2:  ~he~ לָשׁוֹן ~he~ || tongue, gulf
+
+pb:-----------------------------------------------------------------------------------------------------------------------------------
+
+h2:mem
+t2:  ~he~ מְאֹד ~he~ || very, exceedingly
+t2:  ~he~ מַלְאָךְ ~he~ || messenger
+t2:  ~he~  מִן ~he~ || from
+t2:  ~he~   מָלִא  ~he~ || full, filled, full of
+t2:  ~he~    מָלַךְ ~he~ || to rule, reign, be king; become king
+t2:  ~he~  מַיִם  ~he~ || water (always dual)
+t2:  ~he~   מִנְחָה ~he~ || gift, present, offering
+t2:  ~he~   מַעֲשֶׂה ~he~ || work, labor, deed
+t2:  ~he~  מִצְוָה  ~he~ || command, commandment
+t2:  ~he~   מָקוֹם ~he~ || place, location
+t2:  ~he~   מַדּוּעַ  ~he~ || why, on what account?
+t2:  ~he~    מִזְבֵּחַ ~he~ || altar
+t2:  ~he~    מִסְפָּר ~he~ || number, quantity
+t2:  ~he~    מִצְרַיִם ~he~ || Egypt
+t2:  ~he~ מִדְבָּר ~he~ || desert, wilderness, steppe
+t2:  ~he~ מִקְדָּשׁ ~he~ || holy place, sanctuary
+t2:  ~he~ מִשְׁפָּחָה ~he~ || extended family, clan
+t2:  ~he~ מַה ~he~ || what?
+t2:  ~he~ מִי ~he~ || who / whom?
+t2:  ~he~ מַעַל ~he~ || (prep.) above
+t2:  ~he~ מָבֶת ~he~ || death, dying
+
+pb:-----------------------------------------------------------------------------------------------------------------------------------
+
+h2:nun
+t2:  ~he~    נָתַן ~he~ || to give, set, put
+t2:  ~he~   נֶגֶד  ~he~ || opposite, in front of, before (stress nun)
+t2:  ~he~  נָשִֹיא  ~he~ || leader, chieftain
+t2:  ~he~    נָבִיא ~he~ || prophet
+t2:  ~he~   נָגַע  ~he~ || to touch, strike
+t2:  ~he~    נָגַשׁ ~he~ || to approach, draw near, step forward
+t2:  ~he~    נָסַע ~he~ || to tear out, pull up; to journey further on
+t2:  ~he~   נָפַל  ~he~ || to fall
+t2:  ~he~    נֶגַע ~he~ || plague, affliction
+t2:  ~he~ נַעַר ~he~ || young man, servant
+t2:  ~he~ נַעֲרָה ~he~ || young (unmarried) girl, female attendant
+t2:  ~he~ נֶפֶשׁ ~he~ || throat, neck, self, soul
+t2:  ~he~ נָא ~he~ || particle of address (untranslated)
+t2:  ~he~ נְאֻם ~he~ || an oracle of
+t2:  ~he~ נֶגֶב ~he~ || south, arid terrain
+t2:  ~he~ נָהָר ~he~ || river
+t2:  ~he~ נַחַל ~he~ || wadi, stream
+
+h2:samek
+t2:  ~he~  סוּס  ~he~ || horse
+t2:  ~he~   סוּסָה ~he~ || mare
+t2:  ~he~    סָבִיב ~he~ || surrounding, on all sides (noun = surrounding)
+t2:  ~he~   סָפַר  ~he~ || to count, record
+t2:  ~he~    סֵפֶר ~he~ || something written, scroll, letter
+
+pb:-----------------------------------------------------------------------------------------------------------------------------------
+
+h2:ayin
+t2:  ~he~   עוֹלָם  ~he~ || long time, duration; eternity
+t2:  ~he~   עָבַד  ~he~ || to serve, work
+t2:  ~he~   עָבַר  ~he~ || to pass over, pass by move through
+t2:  ~he~    עָמַד ~he~ || to stand, stand before
+t2:  ~he~   עִיר ~he~ || city, town (fem. plural ~he~ עָרִים ~he~)
+t2:  ~he~   עֹלָה ~he~ || burnt offering
+t2:  ~he~   עַמּוּד ~he~ || pillar, tent pole
+t2:  ~he~ עֵץ ~he~ || tree, timber, wood (collective noun)
+t2:  ~he~ עַם ~he~ || people, clan
+t2:  ~he~ עַד ~he~ || (prep.) until, as far as
+t2:  ~he~ עַל ~he~ || (prep.) on, upon, on account of, over
+t2:  ~he~ עִם ~he~ || (prep.) with
+t2:  ~he~ עַל דְּבַר ~he~ || (prep.) because, on account of
+t2:  ~he~ עָפָר ~he~ || dust soil
+t2:  ~he~ עֶצֶם ~he~ || bone
+t2:  ~he~ עֶרֶב ~he~ || sunset, evening
+
+h2:peh
+t2:  ~he~   פֶּן  ~he~ || lest, so that not
+t2:  ~he~   פָּקַד  ~he~ || to visit, appoint, inspect
+t2:  ~he~ פֶּה ~he~ || mouth, opening
+t2:  ~he~ פַּעַם ~he~ || step, pace; time
+
+h2:sade
+t2:  ~he~   צֹאן  ~he~ || flocks, herds
+t2:  ~he~   צוּר ~he~ || rock
+
+pb:-----------------------------------------------------------------------------------------------------------------------------------
+
+h2:qoph
+t2:  ~he~   קוֹל  ~he~ || voice, sound, noise
+t2:  ~he~    קָבַץ ~he~ || to gather together, collect, assemble
+t2:  ~he~   קָדוֹשׁ  ~he~ || holy
+t2:  ~he~   קָדַשׁ  ~he~ || to be holy
+t2:  ~he~   קֹדֶשׁ  ~he~ || something holy, holiness, pl.:votive offerings
+
+h2:resh
+t2:  ~he~ רֹאשׁ ~he~ || head, top, chief (pl.: ~he~    רָאשִׁים ~he~ )
+t2:  ~he~   רָדַף  ~he~ || to pursue, follow
+t2:  ~he~ רִאשׁוֹן ~he~ || first
+t2:  ~he~ רֵעַ ~he~ || friend, companion, neighbor
+
+h2:sin
+t2:  ~he~ שַֹר ~he~ || king's representative, prince, head, leader
+t2:  ~he~ שָֹדֶה ~he~ || field, pasture, arable land
+
+h2:shin
+t2:  ~he~  שָׁם ~he~ || there; then
+t2:  ~he~   שָׁלַח  ~he~ || to send, send out, stretch out
+t2:  ~he~   שָׁמַע  ~he~ || to hear, listen, obey
+t2:  ~he~   שׁמַר  ~he~ || to guard, watch over
+t2:  ~he~  שֹׁמֵר  ~he~ || guard, one who guards
+t2:  ~he~   שׁפַט  ~he~ || to judge (mainly military sense), pass judgment, rule
+t2:  ~he~  שֹׁפֵט  ~he~ || judge, one who judges
+t2:  ~he~   שָׂמיִם ~he~ || heaven, sky (always dual)
+t2:  ~he~ שֵׁם ~he~ || name, reputation
+t2:  ~he~ שׁעַר ~he~ || gate
+t2:  ~he~ שֶׁמֶן ~he~ || oil, fat
+
+h2:taw
+t2:  ~he~ תָּוֶךְ ~he~ || midst
+t2:  ~he~ תַּחַת ~he~ || (prep.) under, in place of
+
+pb:-----------------------------------------------------------------------------------------------------------------------------------
+
+
+
+t2:  ~he~  ~he~ ||
+t2:  ~he~  ~he~ ||
+t2:  ~he~  ~he~ ||
+t2:  ~he~  ~he~ ||
+t2:  ~he~  ~he~ ||
+t2:  ~he~  ~he~ ||
+t2:  ~he~  ~he~ ||
+t2:  ~he~  ~he~ ||
+t2:  ~he~  ~he~ ||
+t2:  ~he~  ~he~ ||
+t2:  ~he~  ~he~ ||
+t2:  ~he~  ~he~ ||
+t2:  ~he~  ~he~ ||
+t2:  ~he~  ~he~ ||
+t2:  ~he~  ~he~ ||
+t2:  ~he~  ~he~ ||
+t2:  ~he~  ~he~ ||
+t2:  ~he~  ~he~ ||
+
+
+========================================================================================================================================
