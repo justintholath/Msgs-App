@@ -2,4 +2,5 @@ Dogmatic_Theology      ||3
 Patristic_Exegesis_2   ||1
 Biblical_Hebrew        ||1
 Bioethics              ||9
+General                ||1
 Speech                 ||1
