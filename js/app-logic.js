@@ -22,7 +22,7 @@ async function main_menu() {
         const [rawFolder, rawCount = '0'] = line.split('||').map(s => s.trim());
         const convFolder = escapeHtmlAttr(rawFolder);
         const fileCount = parseInt(rawCount, 10) || 0;
-        const url = `sub.html?folder=${encodeURIComponent(convFolder)}&count=${fileCount}`;
+        const url = `js/sub.html?folder=${encodeURIComponent(convFolder)}&count=${fileCount}`;
         html += `<a href="${url}" style="color:blue;text-decoration:none;font-size:16px;">` + `${convFolder}</a><br>`;
     }
 
