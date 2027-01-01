@@ -1,0 +1,32 @@
+<!DOCTYPE html><html><head><title>My Spiritual App</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="manifest" href="../manifest.json">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Hofshi:wght@400;700&display=swap">
+<link rel="stylesheet" href="styles.css">
+
+</head><body> 
+
+<div id="html-output">
+</div>
+
+<script src="app-sub-logic.js"></script>
+<script>
+    const params = new URLSearchParams(window.location.search);
+    const convFolder = params.get('folder'); // e.g., "Chapter%201" or decoded folder name
+    const fileCount = parseInt(params.get('count'), 10) || 0;
+    
+    if (convFolder) {
+        GoToChapter(encodeURIComponent(convFolder), fileCount);
+    }
+</script>
+
+
+<script>
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('./sw.js');
+  }
+</script>
+
+</body></html>
+
