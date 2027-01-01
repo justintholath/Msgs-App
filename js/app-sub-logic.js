@@ -48,11 +48,12 @@ async function GoToChapter(convFolder, fileCount = 0) {
 
         htmlOutput.innerHTML =
             '<div class="container">' +
-            '<span onclick="main_menu()" style="cursor:pointer;color:blue;text-decoration:none;font-size:16px;">Back</span><br><br>' +
-            `<b>Error loading chapter:</b><br><pre>${message}</pre>` +
+            `<a href="https://justintholath.github.io/Msgs-App/index.html" style="color:blue;text-decoration:none;font-size:16px;">Back</a>` +
+            `<br><br><b>Error loading chapter:</b><br><pre>${message}</pre>` +
             '</div>';
     }
 };
+
 
 function convertMarkdown(markdownText) {
     try {
@@ -90,9 +91,11 @@ function markdownToHtml(markdown) {
     
     const renderPageBar = (pageNum) =>
     '<hr><div style="display: flex; justify-content: space-between; align-items: center;">' +
-    '<span onclick="main_menu()" style="cursor: pointer; color: blue; text-decoration: none; font-size: 16px;">Main Menu</span>' +
-    '<span onclick="window.scrollTo(0, 0)" style="cursor: pointer; color: blue; text-decoration: none; font-size: 16px;">Page ' 
-    + pageNum + '</span>' + '</div><hr>';
+    `<a href="https://justintholath.github.io/Msgs-App/index.html" style="color:blue;text-decoration:none;font-size:16px;">Main Menu</a>` +
+    '<span onclick="window.scroll(0, 0)" style="cursor: pointer; color: blue; text-decoration: none; font-size: 16px;">Go To Top</span>' +
+    '<span style="font-size: 16px;">Page ' + pageNum + '</span>' +
+    '</div><hr>';
+
 
     let page_pixel = 0;
     let page_control_flag = -2;
@@ -113,7 +116,7 @@ function markdownToHtml(markdown) {
 
     toc.push(
         '<div class="container">',
-        '<span onclick="main_menu()" style="cursor:pointer;color:blue;text-decoration:none;font-size:16px;">Back</span><br>'
+        `<a href="https://justintholath.github.io/Msgs-App/index.html" style="color:blue;text-decoration:none;font-size:16px;">Back</a><br>`
     );
     let toc_pixel = 56;
 
